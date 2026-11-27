@@ -6,7 +6,7 @@
 
 ## Funcionalidad adicional propuesta por el equipo: grabación automática y repetición bajo demanda
 
-Se propone que la plataforma grabe automáticamente cada transmisión, siempre que el anfitrión lo haya autorizado, y que al finalizar el evento la grabación quede disponible como repetición bajo demanda. La repetición conservara la misma configuración de privacidad del evento original, de modo que un evento exclusivo solo para suscriptores solo podrá ser visto nuevamente por ellos. Los creadores de contenido podrán publicar, ocultar o eliminar sus grabaciones desde su canal. Los espectadores autorizados podrán reproducirlas en cualquier momento, con controles para pausar, adelantar y retroceder, junto con el registro  de las preguntas y encuestas realizadas durante el evento.
+Se propone que la plataforma grabe automáticamente cada transmisión cuyo anfitrión haya activado la opción de grabación al configurar el evento, y que al finalizar el evento la grabación quede disponible como repetición bajo demanda. La repetición conservará la misma configuración de privacidad del evento original, de modo que un evento exclusivo para suscriptores solo podrá ser visto nuevamente por ellos. Por defecto, la repetición se publica automáticamente en el canal del creador, quien podrá ocultarla, volver a publicarla o eliminarla en cualquier momento. Los espectadores autorizados podrán reproducirla cuando lo deseen, con controles para pausar, adelantar y retroceder, junto con el registro de las preguntas y encuestas realizadas durante el evento. Los administradores podrán supervisar y retirar grabaciones, del mismo modo que supervisan el contenido transmitido en vivo.
 
 ## Requisito de calidad asociado
 
