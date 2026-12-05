@@ -1,9 +1,17 @@
-# 02c – Necesidades del negocio
+# 02d – Necesidades de los interesados
 
-- **NN-01** Muchas plataformas existentes no ofrecen flexibilidad ni herramientas para **monetizar** eventos en vivo; se requiere una solución accesible y robusta que lo permita.
-- **NN-02** Los creadores necesitan **conectar con su audiencia en tiempo real** (interacción, no solo observación) para fidelizarla.
-- **NN-03** El negocio necesita **captar al menos 10.000 usuarios en los 3 meses posteriores al lanzamiento**.
-- **NN-04** La plataforma debe operar con **alta disponibilidad (99,9 %)** porque los eventos en vivo no se pueden repetir; una caída implica pérdida directa de ingresos y reputación.
-- **NN-05** Se requiere **información de rendimiento** para que creadores, patrocinadores y administración tomen decisiones.
-- **NN-06** *(Extensión)* Aumentar el **valor retenido por suscripción** ofreciendo contenido bajo demanda y reduciendo reclamos por eventos perdidos.
-- **NN-07** *(Extensión)* Operar dentro del **marco legal** (datos personales, derechos de autor).
+| ID | Interesado | Necesidad | Deriva de |
+|---|---|---|---|
+| NI-01 | Creador | Crear, programar y controlar la privacidad de sus eventos fácilmente | NN-01, NN-02 |
+| NI-02 | Creador | Cobrar suscripciones y ver sus ingresos de forma confiable | NN-01 |
+| NI-03 | Creador | Moderar el chat y mantener un ambiente seguro | NN-02, NN-07 |
+| NI-04 | Creador | Conocer el rendimiento de sus transmisiones | NN-05 |
+| NI-05 | Creador | Que su contenido quede disponible tras el evento | NN-06 |
+| NI-06 | Espectador | Acceder rápido y con buena calidad al evento, en móvil o escritorio | NN-02, NN-04 |
+| NI-07 | Espectador | Interactuar (chat, reacciones, encuestas, preguntas) | NN-02 |
+| NI-08 | Espectador | Pagar y cancelar suscripciones de forma segura y transparente | NN-01, NN-07 |
+| NI-09 | Espectador | Ser avisado de eventos de sus creadores y poder ver grabaciones | NN-02, NN-06 |
+| NI-10 | Administrador | Gestionar usuarios, supervisar y cortar contenido inapropiado | NN-04, NN-07 |
+| NI-11 | Administrador | Analizar datos globales para optimizar la plataforma | NN-03, NN-05 |
+| NI-12 | Patrocinador | Métricas confiables de audiencia | NN-05 |
+| NI-13 | Pasarela de pago | Integración segura y conforme a sus políticas | NN-01 |
