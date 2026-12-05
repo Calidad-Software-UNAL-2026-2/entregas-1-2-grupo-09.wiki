@@ -1,7 +1,5 @@
 # 01 – Extensión del modelo verbal
 
-> **Convención:** el bloque "Enunciado original" resume lo que ya trae el modelo verbal. Todo lo marcado como **[DECISIÓN DEL EQUIPO]** es una extensión propia, no parte del enunciado.
-
 ## Aclaraciones y ambigüedades detectadas en el enunciado original
 - No se define cuántos espectadores **concurrentes** debe soportar la plataforma (solo "10.000 usuarios en 3 meses"). *Supuesto del equipo:* 10.000 usuarios registrados no implican 10.000 concurrentes; se dimensiona para 2.000 espectadores concurrentes en un evento, 200 transmisiones simultáneas y 20.000 espectadores concurrentes totales.
 - No se indica el modelo de monetización exacto (suscripción mensual por creador). *Supuesto:* suscripción recurrente mensual por creador, con comisión de la plataforma sobre cada pago.
