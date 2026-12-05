@@ -1,17 +1,20 @@
-# Paso 1 — Extensión del Modelo Verbal
+# 01 – Extensión del modelo verbal
 
-> Recuerda: mínimo 1 funcionalidad adicional + 1 requisito de calidad
-> asociado, señalados explícitamente como decisión del equipo (no parte
-> del enunciado original).
+> **Convención:** el bloque "Enunciado original" resume lo que ya trae el modelo verbal. Todo lo marcado como **[DECISIÓN DEL EQUIPO]** es una extensión propia, no parte del enunciado.
 
-## Funcionalidad adicional propuesta por el equipo: grabación automática y repetición bajo demanda
+## Aclaraciones y ambigüedades detectadas en el enunciado original
+- No se define cuántos espectadores **concurrentes** debe soportar la plataforma (solo "10.000 usuarios en 3 meses"). *Supuesto del equipo:* 10.000 usuarios registrados no implican 10.000 concurrentes; se dimensiona para 2.000 espectadores concurrentes en un evento, 200 transmisiones simultáneas y 20.000 espectadores concurrentes totales.
+- No se indica el modelo de monetización exacto (suscripción mensual por creador). *Supuesto:* suscripción recurrente mensual por creador, con comisión de la plataforma sobre cada pago.
+- "Usuarios de todas las edades" abre el tema de menores de edad y consentimiento. *Supuesto:* registro solo para mayores de 18 años, o con autorización de acudiente (a definir con el cliente).
 
-Se propone que la plataforma grabe automáticamente cada transmisión cuyo anfitrión haya activado la opción de grabación al configurar el evento, y que al finalizar el evento la grabación quede disponible como repetición bajo demanda. La repetición conservará la misma configuración de privacidad del evento original, de modo que un evento exclusivo para suscriptores solo podrá ser visto nuevamente por ellos. Por defecto, la repetición se publica automáticamente en el canal del creador, quien podrá ocultarla, volver a publicarla o eliminarla en cualquier momento. Los espectadores autorizados podrán reproducirla cuando lo deseen, con controles para pausar, adelantar y retroceder, junto con el registro de las preguntas y encuestas realizadas durante el evento. Los administradores podrán supervisar y retirar grabaciones, del mismo modo que supervisan el contenido transmitido en vivo.
+## **[DECISIÓN DEL EQUIPO] Funcionalidad adicional: grabación automática y reproducción bajo demanda (VOD)**
+El equipo decide que toda transmisión se **grabe automáticamente** y quede disponible como contenido bajo demanda una vez finalizada. El creador podrá decidir si la grabación es pública, solo para suscriptores o se elimina, y los suscriptores podrán ver eventos que se perdieron. Esta decisión nace del dominio: el valor de una suscripción baja si el contenido desaparece al terminar el evento, y los creadores educativos (clases, conferencias) necesitan repetición del contenido. También reduce el riesgo de reclamos por "evento pagado y no visto" cuando hay caídas de red.
 
-## Requisito de calidad asociado
+## **[DECISIÓN DEL EQUIPO] Requisito de calidad asociado**
+*Eficiencia de desempeño / confiabilidad:* la grabación de un evento debe estar disponible para reproducción **a más tardar 15 minutos después de finalizada la transmisión**, con una **pérdida máxima del 1 % de la duración grabada**, y mantenerse almacenada **90 días** como mínimo salvo que el creador la elimine. Se verificará con pruebas de carga de transmisión + comprobación automática de duración grabada frente a duración emitida.
 
-En términos de eficiencia y confiabilidad, la repetición de una transmisión de hasta dos horas deberá estar disponible para los espectadores en un tiempo no superior a 15 minutos después de finalizado el evento. Asimismo, al menos el 99% de las transmisiones con una duración superior a un minuto deberán quedar grabadas de forma completa, sin interrupciones mayores a 5 segundos.
-
-## Justificación de la decisión
-
-El modelo verbal describe la plataforma únicamente durante el desarrollo del evento en vivo, sin establecer que ocurre con el contenido una vez finaliza la transmisión. El modelo de negocio "LiveStream" se sustenta en la monetización mediante suscripciones. Por eso el equipo se encuentra un vacío relevante: un suscriptor que no logra conectarse a tiempo a un concierto, una clase magistral o una conferencia pierde el contenido por el cual esta pagando, lo que constituye un motivo directo para cancelar su suscripción.
+## **[DECISIÓN DEL EQUIPO] Riesgos y requisitos adicionales inferidos del dominio**
+- **Derechos de autor:** transmisiones con música o contenido de terceros (conciertos, eventos deportivos) pueden generar reclamos; se prevé mecanismo de reporte y baja de contenido.
+- **Protección de datos personales:** cumplimiento de la Ley 1581 de 2012 (Colombia) y manejo de datos de pago delegado a la pasarela (la plataforma no almacena números de tarjeta).
+- **Contenido ilegal o dañino en vivo:** capacidad del administrador de cortar una transmisión en curso.
+- **Picos de audiencia:** eventos populares generan tráfico súbito; la escalabilidad debe ser elástica, no solo "continua".
