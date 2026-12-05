@@ -1,17 +1,9 @@
-# Paso 2.2 — Necesidades del Negocio
+# 02c – Necesidades del negocio
 
-_El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
-
-| ID  | Necesidad                    |
-| :-- | :--------------------------- |
-| N-1 | Permitir que los creadores de contenido **moneticen** sus eventos en vivo mediante suscripciones, dado que las plataformas existentes no ofrecen la flexibilidad necesaria para hacerlo. *(Enunciado §2)* |
-| N-2 | Diferenciarse de otras plataformas ofreciendo **participación activa en tiempo real** (comentarios, reacciones, preguntas) y no solo observación. *(Enunciado §2 y §3)* |
-| N-3 | Evitar interrupciones del servicio durante los eventos importantes, ya que un evento en vivo interrumpido no puede repetirse. *(Enunciado §5)* |
-| N-4 | Contar con **información de rendimiento** de las transmisiones y de la plataforma que permita optimizarlas. *(Enunciado §3 y §4)* |
-| N-5 | **[Extensión del equipo]** Reducir las cancelaciones de suscripción, evitando que el suscriptor pierda el contenido por el que pagó cuando no alcanza a verlo en vivo. *([[01-Extension-Modelo-Verbal]])* |
-| N-6 | Mantener el control sobre el contenido que se transmite y se publica, para evitar riesgos legales y reputacionales para la plataforma y sus creadores. |
-| N-7 | Garantizar la confianza de creadores y espectadores en el manejo de sus cuentas y transacciones financieras para viabilizar el modelo de negocio |
-
-Preguntar al monitor:
-
-| N-8 | Lograr una rápida adopción y crecimiento en el mercado, alcanzando al menos 10000 usuarios en los primeros 3 meses |
+- **NN-01** Muchas plataformas existentes no ofrecen flexibilidad ni herramientas para **monetizar** eventos en vivo; se requiere una solución accesible y robusta que lo permita.
+- **NN-02** Los creadores necesitan **conectar con su audiencia en tiempo real** (interacción, no solo observación) para fidelizarla.
+- **NN-03** El negocio necesita **captar al menos 10.000 usuarios en los 3 meses posteriores al lanzamiento**.
+- **NN-04** La plataforma debe operar con **alta disponibilidad (99,9 %)** porque los eventos en vivo no se pueden repetir; una caída implica pérdida directa de ingresos y reputación.
+- **NN-05** Se requiere **información de rendimiento** para que creadores, patrocinadores y administración tomen decisiones.
+- **NN-06** *(Extensión)* Aumentar el **valor retenido por suscripción** ofreciendo contenido bajo demanda y reduciendo reclamos por eventos perdidos.
+- **NN-07** *(Extensión)* Operar dentro del **marco legal** (datos personales, derechos de autor).
