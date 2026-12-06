@@ -1,8 +1,5 @@
 # Paso 5.1 — Tailoring normativo de la gestión de riesgos
 
-> **Lidera:** Persona A · **Revisa:** Persona B
-> **Fuentes citadas:** ISO/IEC/IEEE 12207:2017, cláusula 6.3.4 (texto original en inglés entre comillas, con traducción del equipo) y CMMI para Desarrollo v1.3 (CMU/SEI-2010-TR-033), área de proceso *Risk Management* (RSKM) y meta genérica GG 2.
-
 ---
 
 ## 1. Introducción
