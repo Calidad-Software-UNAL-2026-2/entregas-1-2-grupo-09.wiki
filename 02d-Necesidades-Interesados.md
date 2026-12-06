@@ -13,5 +13,5 @@
 | NI-09 | Espectador | Ser avisado de eventos de sus creadores y poder ver grabaciones | NN-02, NN-06 |
 | NI-10 | Administrador | Gestionar usuarios, supervisar y cortar contenido inapropiado | NN-04, NN-07 |
 | NI-11 | Administrador | Analizar datos globales para optimizar la plataforma | NN-03, NN-05 |
-| NI-12 | Patrocinador | Métricas confiables de audiencia | NN-05 |
+| NI-12 | Patrocinador | Métricas confiables de audiencia de los eventos que patrocina (las recibe del creador mediante el reporte exportable, RF-41) | NN-01, NN-05 |
 | NI-13 | Pasarela de pago | Integración segura y conforme a sus políticas | NN-01 |
