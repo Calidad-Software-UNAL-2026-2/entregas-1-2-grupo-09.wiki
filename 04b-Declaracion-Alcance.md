@@ -2,35 +2,36 @@
 
 ## 1. Objetivos del proyecto
 
-| Objetivo | Descripción |
-| -------- | ----------- |
-|          |             |
+- **General:** desarrollar y entregar en 6 meses la plataforma web "LiveStream" para transmisiones en vivo interactivas con monetización por suscripción.
+- **Específicos:** (1) sistema de transmisión WebRTC con chat, encuestas y preguntas; (2) suscripciones y pagos con Wompi (tarjeta, Nequi, cuenta Bancolombia) y PayPal para pagos internacionales; (3) analítica para creadores y administradores; (4) grabación y VOD (extensión del equipo); (5) cumplir los RNF: SUS ≥ 80, UI ≤ 2 s, video ≤ 3 s, disponibilidad 99,9 %, 2FA; (6) soportar 10.000 usuarios en los primeros 3 meses y 200 transmisiones simultáneas.
 
 ## 2. Restricciones del proyecto
 
-| Tipo | Restricción |
-| ---- | ----------- |
-|      |             |
+- **Gestión:** 6 meses, equipo de ejecución de 5 desarrolladores (supuesto de capacidad), presupuesto acotado (ver Paso 6), todo el trabajo documentado en GitHub.
+- **Tecnológicas:** WebRTC para transmisión, Wompi como pasarela principal y PayPal para pagos internacionales (sin almacenar datos de tarjeta; Stripe no está disponible para empresas colombianas), navegadores modernos (Chrome, Firefox, Safari, Edge), infraestructura en la nube con escalado elástico.
+- **Legales:** Ley 1581 de 2012 (datos personales); política de derechos de autor.
 
 ## 3. Qué entra en el alcance
 
--
+Los 9 módulos MOD-00 a MOD-08 (41 RF y 14 RNF), sitio web responsivo para móvil y escritorio, panel de administración, integración con pasarelas de pago, correo y notificaciones push, pruebas de carga y estrés, pruebas de usabilidad (SUS), documentación técnica y manual de usuario, despliegue en producción.
 
 ## 4. Qué NO entra en el alcance
 
--
+- Aplicaciones móviles nativas (iOS/Android).
+- Ingesta por RTMP/software de transmisión externo (OBS) y transmisión multicámara.
+- Publicidad, gestión de campañas de patrocinio dentro de la plataforma (el patrocinador no tiene cuenta propia; recibe el reporte exportable del RF-41), propinas y venta de entradas por evento (solo suscripciones).
+- Subtitulado automático, traducción y múltiples idiomas (solo español).
+- DRM avanzado y detección automática de derechos de autor (solo reporte manual).
+- Operación, soporte y mantenimiento posteriores a la entrega (más allá de la garantía acordada en el contrato).
+- Recomendaciones personalizadas con IA.
 
-> Los criterios de aceptación y las exclusiones no se redactan como
-> secciones separadas: quedan cubiertos implícitamente por los
-> requisitos no funcionales y por lo declarado aquí como fuera de alcance.
+> Los criterios de aceptación y las exclusiones no se redactan como secciones separadas: quedan cubiertos por los RNF-01 a RNF-14 y por las necesidades de negocio NN-01 a NN-07; lo no listado arriba como "dentro del alcance" se considera excluido. El detalle medible está en el contrato ([[08b-Contrato]], Anexo 4).
+
+**Entregables principales del producto:** 1. PMP y contrato; 2. especificación de requisitos; 3. arquitectura y diseño; 4. incremento 1 (núcleo de transmisión); 5. incremento 2 (monetización y VOD); 6. incremento 3 (analítica, administración, notificaciones); 7. informes de pruebas (funcionales, carga, estrés, seguridad); 8. informe de usabilidad (SUS); 9. producto desplegado; 10. manuales y acta de entrega.
 
 ## 5. EDT / WBS
 
-_Herramienta libre (diagrams.net, PowerPoint, Excel, a mano, etc.).
-Arrastra la imagen/captura directamente a este editor — GitHub la sube
-y genera el enlace automáticamente._
-
-<!-- Arrastra aquí la imagen del EDT -->
+![EDT de LiveStream](edt.png)
 
 ## 6. Índice de entregables del proyecto
 
@@ -44,19 +45,22 @@ A continuación se enumeran todos los artefactos que componen este proyecto, dó
 | Necesidades del negocio                           | Wiki: `02c-Necesidades-Negocio`                                                                    | El porqué de alto nivel del proyecto: qué problema de negocio resuelve.                                                                                                                                                                    |
 | Necesidades de los interesados                    | Wiki: `02d-Necesidades-Interesados`                                                                | Necesidades derivadas de los actores y de las necesidades de negocio: qué requiere cada actor para que la necesidad de negocio se satisfaga.                                                                                               |
 | Requisitos de interfaz                            | Wiki: `02e-Requisitos-Interfaz`                                                                    | Interacciones con otros sistemas o servicios mencionados o inferidos (APIs, pasarelas de pago, notificaciones, etc.).                                                                                                                      |
+| Requisitos de solución (fuente de los issues)       | Wiki: `02f-Requisitos-Solucion-Issues`                                                             | Texto completo de los 41 RF y 14 RNF con sus criterios de aceptación, del que se crean los issues de requisitos. |
 | Requisitos funcionales/no funcionales             | Issues: módulos (`tipo:modulo`, issues padre) y requisitos (`tipo:funcional` / `tipo:no-funcional`, sub-issues) + Project, vista **Registro de Requisitos** | Requisitos de solución: funcionales, agrupados por módulo del sistema, y no funcionales.                                                                                                                                                   |
 | Mapa de procesos (completo)                       | Wiki: `03a-Mapa-Procesos-Caracterizacion`                                                           | Selección justificada de los procesos del ciclo de vida (estratégicos, de apoyo y clave), con su desglose de Entradas, Actividades, Salidas y Recursos, y el diagrama del mapa de procesos resultante.                                     |
-| Mapa de procesos (clave, generado)                | `docs/mapa-procesos.md`                                                                            | Representación interactiva, generada por el workflow de GitHub Actions, de las Entradas, Actividades, Salidas y Recursos de los procesos clave seleccionados.                                                                              |
+| Mapa de procesos (clave, generado)                | `docs/mapa-procesos.md`                                                                            | Representación interactiva, generada por el workflow de GitHub Actions (`mapa-procesos-flujo-unico.yml`), de las Entradas, Actividades, Salidas y Recursos de los procesos clave seleccionados.                                                                              |
 | Tailoring de planificación (referencia)           | Wiki: `04a-Tailoring-Normativo-Planificacion-Proyecto`                                             | Ejemplo resuelto de _tailoring_ de ISO/IEC/IEEE 12207 y CMMI para el proceso de planificación del proyecto. Material de referencia, no es un entregable evaluable por sí mismo.                                                            |
 | Alcance, EDT y entregables                        | Wiki: `04b-Declaracion-Alcance`                                                                    | Objetivos, restricciones, declaración de alcance (qué entra y qué no entra en el proyecto) y Estructura de Desglose del Trabajo (EDT/WBS), con su diagrama correspondiente.                                                                |
 | Modelo de ciclo de vida                           | Wiki: `04c-Modelo-Ciclo-Vida`                                                                      | Definición formal y justificada del modelo de ciclo de vida del proyecto, a partir del mapa de procesos del Paso 3, con su representación gráfica.                                                                                         |
 | Introducción a gestión de riesgos                 | Wiki: `05a-Intro-Gestion-Riesgos`                                                                   | _Tailoring_ de ISO/IEC/IEEE 12207 y CMMI aplicado a la gestión de riesgos, con cita textual de las cláusulas seleccionadas, e introducción de cómo el equipo la abordará.                                                                  |
 | Registro de riesgos                               | Issues (label `riesgo`) + Project, vista **Registro de Riesgos**                                   | Riesgos identificados, documentados con causa, efecto, responsable, análisis cualitativo (probabilidad × impacto) y plan de acción, consolidados como línea base de riesgos del proyecto.                                                  |
+| Registro de riesgos (tabla consolidada)           | Wiki: `05b-Registro-Riesgos`                                                                       | Los 15 riesgos con todos sus campos en una sola tabla, para lectura rápida; los issues `[RSG-XX]` son la fuente oficial. |
 | Introducción a estimación + FPA/Planning Poker    | Wiki: `06a-Intro-Estimacion`                                                                        | _Tailoring_ de ISO/IEC/IEEE 12207 y CMMI aplicado a la estimación, el cronograma y el presupuesto, con cita textual de las cláusulas seleccionadas; estimación de esfuerzos mediante Análisis de Puntos de Función (FPA) y Planning Poker. |
+| Hoja de estimación                                | `docs/06c-Estimacion-LiveStream.xlsx`                                                              | Detalle del FPA (DET, RET/FTR), la sesión de Planning Poker, el PERT con ruta crítica, el presupuesto y la curva S. |
 | Cronograma, PERT y ruta crítica                   | Issues (label `actividad`) + Project, vista **Roadmap**                                            | Cronograma por hitos y actividades, con estimación PERT (optimista, más probable, pesimista), análisis de ruta crítica y diagrama de Gantt.                                                                                                |
 | Presupuesto y curva S                             | Wiki: `06b-Presupuesto-Curva-S`                                                                     | Presupuesto con reservas de contingencia y de gestión, integrado en una tabla o gráfico de curva S.                                                                                                                                        |
 | Aplicación normativa (identificación y selección) | Wiki: `07a-Aplicacion-Normativa`                                                                   | Identificación de los procesos involucrados en la gestión de calidad, riesgos y ruta crítica, y selección justificada de un mínimo de tres procesos críticos, siguiendo el principio de Pareto.                                            |
-| Caracterización de procesos (una por proceso)     | Wiki: `07b-Molde-Caracterizacion-Proceso` (molde, no se modifica) y una página por proceso (`07c-Proceso-<Nombre>`, `07d-Proceso-<Nombre>`, ...)                  | Caracterización de cada proceso seleccionado según ISO/IEC/IEEE 12207 y CMMI, con cita textual de cada cláusula, y narrativa de implementación que integra explícitamente todos los elementos seleccionados.                               |
+| Caracterización de procesos (una por proceso)     | Wiki: `07b-Molde-Caracterizacion-Proceso` (molde, no se modifica) y `07c-Proceso-Arquitectura-Diseno`, `07d-Proceso-Verificacion`, `07e-Proceso-Evaluacion-Control` | Caracterización de cada proceso seleccionado según ISO/IEC/IEEE 12207 y CMMI, con cita textual de cada cláusula, y narrativa de implementación que integra explícitamente todos los elementos seleccionados. |
 | PMP                                               | Wiki: `08a-PMP`                                                                                    | Estructura del Plan de Gestión del Proyecto según la ISO 16326:2009, con la cobertura explícita de cada sección de la norma a partir de lo desarrollado en los Pasos 1 a 7.                                                                |
 | Contrato                                          | Wiki: `08b-Contrato`                                                                               | Contrato del proyecto, según la forma y estructura explicada en clase.                                                                                                                                                                     |
 
