@@ -123,5 +123,3 @@ El proyecto cuenta con un registro de 15 riesgos priorizados, con dueño y plan 
 
 ---
 
-> El Registro de Riesgos completo se lleva como **Issues** con label `riesgo` (vista "Registro de Riesgos" del Project). Su contenido base está en [[05b-Registro-Riesgos]].
-
