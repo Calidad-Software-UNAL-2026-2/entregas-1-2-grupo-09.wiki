@@ -8,19 +8,24 @@
   - [[02c-Necesidades-Negocio]]
   - [[02d-Necesidades-Interesados]]
   - [[02e-Requisitos-Interfaz]]
+  - [[02f-Requisitos-Solucion-Issues]]
 - Paso 3: [[03a-Mapa-Procesos-Caracterizacion]]
 - Paso 4:
   - [[04a-Tailoring-Normativo-Planificacion-Proyecto]]
   - [[04b-Declaracion-Alcance]]
   - [[04c-Modelo-Ciclo-Vida]]
-- Paso 5: [[05a-Intro-Gestion-Riesgos]]
+- Paso 5:
+  - [[05a-Intro-Gestion-Riesgos]]
+  - [[05b-Registro-Riesgos]]
 - Paso 6:
   - [[06a-Intro-Estimacion]]
   - [[06b-Presupuesto-Curva-S]]
 - Paso 7:
   - [[07a-Aplicacion-Normativa]]
   - [[07b-Molde-Caracterizacion-Proceso]]
-  - _(agregar aquí cada proceso caracterizado: 07c-Proceso-Nombre, 07d-Proceso-Nombre, ... mínimo tres)_
+  - [[07c-Proceso-Arquitectura-Diseno]]
+  - [[07d-Proceso-Verificacion]]
+  - [[07e-Proceso-Evaluacion-Control]]
 - Paso 8:
   - [[08a-PMP]]
   - [[08b-Contrato]]
