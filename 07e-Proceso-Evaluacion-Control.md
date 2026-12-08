@@ -31,7 +31,7 @@
 | b.8) "Monitor critical processes and new technologies." | Se aplica | Seguimiento especial de WebRTC y de la integración con Wompi |
 | b.9) "Analyze measurement results and make recommendations." | Se aplica | Usa las medidas definidas en el Paso 6 (6.3.7) |
 | b.10) "Record and provide status and findings from assessment tasks." | Se aplica | Informe de estado semanal en GitHub |
-| b.11) "Monitor process execution within the project." | No se aplica | Se aborda en la Entrega 2 (KPI de procesos) |
+| b.11) "Monitor process execution within the project." | No se aplica | El control se hace sobre el avance y los productos (b.3, b.6); no se definen medidas de ejecución de los procesos porque el proyecto no tiene datos históricos para fijarles metas |
 | **c) "Control the project."** (*Controlar el proyecto*) | **Se aplica** | |
 | c.1) "Initiate necessary actions needed to address identified issues." | Se aplica | Acciones correctivas como issues con responsable y fecha |
 | c.2) "Initiate necessary project replanning." | Se aplica | Si la desviación pasa del 15 % en dos hitos seguidos, se re-estima |
@@ -51,7 +51,7 @@
 | GP 2.6 "Control Work Products" | Se aplica | Informes de estado y líneas base de cronograma y costo bajo control de versiones |
 | GP 2.7 "Identify and Involve Relevant Stakeholders" | Se aplica | El cliente participa en las revisiones de hito |
 | GP 2.10 "Review Status with Higher Level Management" | Se aplica | Revisión de hito con el cliente, que hace de alta gerencia |
-| GP 2.1, 2.5, 2.8, 2.9 | No se aplica | Sin política organizacional (2.1); formación asumida (2.5); controlar el proceso de control se abordará con KPI en la Entrega 2 (2.8); sin evaluador independiente (2.9) |
+| GP 2.1, 2.5, 2.8, 2.9 | No se aplica | Sin política organizacional (2.1); formación asumida (2.5); el proceso de control no se mide aparte: su efecto se ve en el cumplimiento de los hitos (2.8); sin evaluador independiente (2.9) |
 
 ### 3.2 Área de proceso Monitoreo y Control del Proyecto (PMC)
 
@@ -63,7 +63,7 @@ Propósito: *"The purpose of Project Monitoring and Control (PMC) is to provide 
 | SP 1.1 "Monitor Project Planning Parameters" | Se aplica | Avance, esfuerzo y costo cada semana |
 | SP 1.2 "Monitor Commitments" | Parcial | Se monitorean solo los compromisos externos de los que depende la ruta crítica: la habilitación de suscripciones en Wompi (depende del NIT del cliente), las aprobaciones del cliente en 10 días hábiles y la contratación de la prueba de penetración antes de A18. Los compromisos internos del equipo no se siguen aparte, porque ya se ven en el avance semanal de cada actividad (SP 1.1) |
 | SP 1.3 "Monitor Project Risks" | Se aplica | Revisión de los disparadores del registro de riesgos |
-| SP 1.4 "Monitor Data Management" | No se aplica | No hay plan formal de gestión de datos (brecha del PMP) |
+| SP 1.4 "Monitor Data Management" | No se aplica | No hay un plan de datos separado: la información del proyecto se gestiona dentro de Gestión de configuración (PMP 8.5) y se controla allí, con las líneas base de cada hito |
 | SP 1.5 "Monitor Stakeholder Involvement" | Parcial | Se monitorea la participación de los dos interesados que tienen compromisos en el plan: el cliente, que asiste y aprueba cada revisión de hito, y los usuarios piloto, que participan en la validación (H5). Los demás interesados (creadores, espectadores, patrocinadores) no tienen actividades asignadas en el cronograma, así que no hay participación que medir |
 | SP 1.6 "Conduct Progress Reviews" | Se aplica | Reunión semanal |
 | SP 1.7 "Conduct Milestone Reviews" | Se aplica | Revisión al cierre de H1 a H6 |

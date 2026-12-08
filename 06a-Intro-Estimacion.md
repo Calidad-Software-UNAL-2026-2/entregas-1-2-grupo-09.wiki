@@ -57,7 +57,7 @@ Sus resultados son: la estimación con FPA y Planning Poker, el cronograma con P
 | a.3) "Identify and prioritize the information needs." | Se aplica | ¿Las tasas h/PF y h/SP son realistas? ¿Se cumple el cronograma? |
 | a.4) "Select and specify measures that satisfy the information needs." | Se aplica | Horas reales vs. estimadas, velocidad (SP por incremento), desviación por actividad crítica |
 | a.5) "Define data collection, analysis, access, and reporting procedures." | Se aplica | Horas en cada issue `[ACT-XX]`; análisis al cierre de cada hito |
-| a.6) "Define criteria for evaluating the information items and the Measurement process." | No se aplica | Se aborda en la Entrega 2 (KPI de procesos) |
+| a.6) "Define criteria for evaluating the information items and the Measurement process." | No se aplica | Con un proyecto de 26 semanas y solo tres medidas (horas, puntos de historia y costo acumulado), no se justifica definir criterios formales para evaluar el propio proceso de medición |
 | a.7) "Identify and plan for the necessary enabling systems or services to be used." | Se aplica | GitHub Projects y la hoja de cálculo |
 | **b) "Perform measurement"** (*Realizar la medición*) | **Parcial** | Ocurre durante la ejecución; aquí solo se define cómo |
 | b.1) "Integrate manual or automated procedures for data generation, collection, analysis and reporting into the relevant processes." | Se aplica | El registro de horas se integra al cierre de cada issue |
@@ -74,9 +74,9 @@ Se persigue **GG 2 "Institutionalize a Managed Process"** (*Institucionalizar un
 | **GP 2.4 "Assign Responsibility"** | Designar responsables | Persona B lidera; Persona A participa en el Planning Poker y revisa |
 | **GP 2.6 "Control Work Products"** | Controlar los productos de trabajo | El Excel y el cronograma quedan como línea base en la wiki y en el Project |
 | **GP 2.7 "Identify and Involve Relevant Stakeholders"** | Involucrar a los interesados | Ambos integrantes votan en el Planning Poker; el cliente hipotético conoce el plazo y el precio por el contrato |
-| **GP 2.10 "Review Status with Higher Level Management"** | Revisar con la alta gerencia | El cronograma y el presupuesto se presentan en la sustentación (comité de la licitación) |
+| **GP 2.10 "Review Status with Higher Level Management"** | Revisar con la alta gerencia | El cronograma y el presupuesto se presentan al comité de la licitación junto con la propuesta |
 
-*Prácticas genéricas no seleccionadas:* GP 2.1 (sin política organizacional), GP 2.5 (la formación en FPA y PERT se asume del curso), GP 2.8 (el monitoreo del proceso de estimación se hace dentro de Evaluación y control, Paso 7) y GP 2.9 (sin evaluador independiente).
+*Prácticas genéricas no seleccionadas:* GP 2.1 (sin política organizacional), GP 2.5 (los integrantes ya dominan FPA, Planning Poker y PERT, así que no se programa formación aparte), GP 2.8 (el monitoreo del proceso de estimación se hace dentro de Evaluación y control, Paso 7) y GP 2.9 (sin evaluador independiente).
 
 ### 2.4 CMMI — Área de proceso Planificación del Proyecto (PP)
 
@@ -133,7 +133,7 @@ Como las tasas por PF y por SP son supuestos, el equipo definió cómo se correg
 
 ### 3.6 Revisión y línea base
 
-Antes de cerrar, Persona A revisó los conteos del FPA y la lógica de dependencias del cronograma. El cronograma y el presupuesto se presentan al comité de la licitación en la sustentación (**GP 2.10**) y quedan como línea base de tiempo y costo (**GP 2.6**); todo cambio posterior debe registrarse en el historial del Project y de la wiki. La consolidación en un plan único (**b.7**, **SP 2.7**) se hace en el PMP.
+Antes de cerrar, Persona A revisó los conteos del FPA y la lógica de dependencias del cronograma. El cronograma y el presupuesto se presentan al comité de la licitación junto con la propuesta (**GP 2.10**) y quedan como línea base de tiempo y costo (**GP 2.6**); todo cambio posterior debe registrarse en el historial del Project y de la wiki. La consolidación en un plan único (**b.7**, **SP 2.7**) se hace en el PMP.
 
 ---
 
@@ -159,7 +159,7 @@ Antes de cerrar, Persona A revisó los conteos del FPA y la lógica de dependenc
 
 Capacidad del equipo de desarrollo de la consultora: 5.200 h (5 personas × 26 semanas × 40 h). Las tres cifras caben en ella: Planning Poker 2.316 h (45 %), PERT 3.968 h (76 %) y FPA 4.150 h (80 %).
 
-**Lectura de la diferencia.** El Planning Poker da 1.834 h menos que el FPA, y la diferencia es esperable: el Poker estima solo el desarrollo de las historias RF, mientras que el FPA mide el tamaño funcional completo (datos, salidas y reglas de negocio) y por eso se acerca a la suma de actividades del cronograma, que además incluye gestión, arquitectura, pruebas de carga y seguridad, corrección de hallazgos y transición. El cronograma y el presupuesto se basan en el PERT; el FPA y el Poker sirven como cotas superior e inferior para juzgarlo. La tasa de 14 h/PF está en el extremo alto de los rangos de la clase para "sistema empresarial mediano" (10–15 h/PF) y "plataforma cloud-native madura" (8–15 h/PF), porque el tiempo real con WebRTC exige más que un sistema transaccional típico. Ambas tasas (14 h/PF y 12 h/SP) se calibran con la velocidad real tras el incremento 1.
+**Lectura de la diferencia.** El Planning Poker da 1.834 h menos que el FPA, y la diferencia es esperable: el Poker estima solo el desarrollo de las historias RF, mientras que el FPA mide el tamaño funcional completo (datos, salidas y reglas de negocio) y por eso se acerca a la suma de actividades del cronograma, que además incluye gestión, arquitectura, pruebas de carga y seguridad, corrección de hallazgos y transición. El cronograma y el presupuesto se basan en el PERT; el FPA y el Poker sirven como cotas superior e inferior para juzgarlo. La tasa de 14 h/PF está en el extremo alto de los rangos de referencia para "sistema empresarial mediano" (10–15 h/PF) y "plataforma cloud-native madura" (8–15 h/PF), porque el tiempo real con WebRTC exige más que un sistema transaccional típico. Ambas tasas (14 h/PF y 12 h/SP) se calibran con la velocidad real tras el incremento 1.
 
 ## Cronograma: PERT y ruta crítica (días hábiles)
 | ID | Actividad | Hito | Pers. | O | M | P | Pred. | te | σ | ES | EF | LS | LF | Holgura | Crítica | Sem. ini–fin |

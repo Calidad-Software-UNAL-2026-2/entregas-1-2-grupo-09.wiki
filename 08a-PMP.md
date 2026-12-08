@@ -10,7 +10,7 @@
 |---|---|
 | Proyecto | Plataforma de Transmisiones en Vivo "LiveStream" |
 | Organización emisora | NodoNueve Software S.A.S. — Grupo 09, Calidad de Software 2026-2, Universidad Nacional de Colombia, Sede Medellín |
-| Identificador | PMP-LS-001, versión 1.0 (línea base de la Entrega 1) |
+| Identificador | PMP-LS-001, versión 1.0 (línea base) |
 | Fecha de emisión | 27 de julio de 2027 |
 
 ## Página de firmas
@@ -24,13 +24,13 @@
 
 | Versión | Fecha | Secciones que cambiaron | Por qué |
 |---|---|---|---|
-| 1.0 | 27 de julio de 2027 | Documento completo | Línea base de la Entrega 1 (PMP inicial) |
+| 1.0 | 27 de julio de 2027 | Documento completo | Línea base (PMP inicial) |
 
-Las versiones siguientes se registran en esta tabla (la Entrega 2 agrega la versión 1.1). Las páginas modificadas se pueden comparar en el historial de la wiki.
+Las versiones siguientes se registran en esta tabla. Las páginas modificadas se pueden comparar en el historial de la wiki.
 
 ## Prefacio
 
-Este plan describe cómo la consultora planificará, ejecutará, controlará y cerrará el desarrollo de LiveStream, una plataforma web de transmisiones en vivo con interacción en tiempo real y monetización por suscripción. Se elabora en el contexto de una licitación: el enunciado del curso funciona como solicitud de propuesta y este PMP, junto con el contrato ([[08b-Contrato]]), es la oferta. Está dirigido al cliente (comité de la licitación), al equipo de ejecución de la consultora y a los evaluadores del curso.
+Este plan describe cómo la consultora planificará, ejecutará, controlará y cerrará el desarrollo de LiveStream, una plataforma web de transmisiones en vivo con interacción en tiempo real y monetización por suscripción. Se elabora en el contexto de una licitación: el enunciado del caso funciona como solicitud de propuesta y este PMP, junto con el contrato ([[08b-Contrato]]), es la oferta. Está dirigido al cliente (comité de la licitación) y al equipo de ejecución de la consultora.
 
 ## Tabla de contenido
 
@@ -99,14 +99,13 @@ El costo base es de 208.060.000 COP. Con la reserva de contingencia del 10 % (20
 
 ### 1.2 Evolución del plan
 
-Este PMP es un documento vivo en la wiki. Hay actualizaciones programadas al cierre de cada hito (H1 a H6) y en cada entrega del curso, y no programadas cuando se aprueba una orden de cambio o se re-planifica por una desviación (ver sección 6). La versión 1.0 es la línea base y queda bajo control de configuración en el historial de la wiki. Cada cambio posterior lo hace un integrante, lo revisa el otro y se registra en el **Historial de cambios** con versión, fecha, secciones y motivo. Las actualizaciones se comunican al cliente en la siguiente revisión de hito.
+Este PMP es un documento vivo en la wiki. Hay actualizaciones programadas al cierre de cada hito (H1 a H6), y no programadas cuando se aprueba una orden de cambio o se re-planifica por una desviación (ver sección 6). La versión 1.0 es la línea base y queda bajo control de configuración en el historial de la wiki. Cada cambio posterior lo hace un integrante, lo revisa el otro y se registra en el **Historial de cambios** con versión, fecha, secciones y motivo. Las actualizaciones se comunican al cliente en la siguiente revisión de hito.
 
 ## 2. Referencias
 
 | Documento | Versión / fecha | Uso en este plan |
 |---|---|---|
 | Enunciado "Plataforma de Transmisiones en Vivo LiveStream", Calidad de Software, Prof. Albeiro Espinosa Bedoya | 2025-2 | Modelo verbal (solicitud de propuesta) |
-| Rúbrica de evaluación, Entrega 1 | 2026-2 | Pasos de trabajo |
 | ISO/IEC/IEEE 12207:2017, *Software life cycle processes* | 2017 | Procesos del ciclo de vida y tailoring |
 | ISO/IEC/IEEE 16326:2009, *Project management* | 2009 | Estructura de este PMP |
 | CMMI para Desarrollo v1.3 (CMU/SEI-2010-TR-033) | 2010 | Áreas de proceso y prácticas |
@@ -144,7 +143,7 @@ El proyecto sigue un modelo **incremental** con una fase inicial secuencial. En 
 
 ### 4.2 Plan de mejora de procesos
 
-Al cierre de cada hito, la revisión incluye una pregunta sobre el proceso: qué falló, cuál fue la causa raíz y qué se cambia para el siguiente incremento. Las lecciones se registran como issues y los cambios al proceso se reflejan en este PMP. **Brecha parcial:** no hay un plan formal de evaluación de procesos (por ejemplo, contra CMMI). La Entrega 2 lo complementa con KPI por proceso crítico y un ciclo PDCA.
+Al cierre de cada hito, la revisión incluye una pregunta sobre el proceso: qué falló, cuál fue la causa raíz y qué se cambia para el siguiente incremento. Las lecciones se registran como issues y los cambios al proceso se reflejan en este PMP. **Brecha parcial:** no hay un plan formal de evaluación de procesos (por ejemplo, contra CMMI). La siguiente versión del PMP lo complementa con KPI por proceso crítico y un ciclo PDCA.
 
 ### 4.3 Plan de infraestructura
 
@@ -166,7 +165,7 @@ Cada incremento se entrega con su informe de verificación. El cliente tiene 10 
 - **Wompi y PayPal:** proveedores de pagos (habilitación de suscripciones, sandbox, eventos).
 - **Proveedor de nube y CDN:** infraestructura.
 - **Proveedores de correo y notificaciones push:** servicios contratados.
-- **Comité de la licitación (docente y monitor):** evalúa la propuesta.
+- **Comité de la licitación:** evalúa la propuesta.
 
 #### 4.6.2 Interfaces internas
 
@@ -261,7 +260,7 @@ Cada semana se compara el costo acumulado real con la curva S. La reserva de con
 
 ### 6.5 Plan de aseguramiento de la calidad
 
-La calidad del producto se controla con verificación por incremento (pruebas funcionales, de integración, carga, seguridad y compatibilidad), validación con usuarios (SUS ≥ 80) y revisión entre pares de cada pull request. La calidad del proceso, con revisiones cruzadas entre los 2 integrantes y no conformidades registradas como issues. **Brecha:** no hay evaluación de proveedores (Wompi y la nube se tratan como riesgos de terceros) ni evaluación formal de procesos. La Entrega 2 desarrolla el plan de calidad completo.
+La calidad del producto se controla con verificación por incremento (pruebas funcionales, de integración, carga, seguridad y compatibilidad), validación con usuarios (SUS ≥ 80) y revisión entre pares de cada pull request. La calidad del proceso, con revisiones cruzadas entre los 2 integrantes y no conformidades registradas como issues. **Brecha:** no hay evaluación de proveedores (Wompi y la nube se tratan como riesgos de terceros) ni evaluación formal de procesos. El plan de calidad completo se incorpora en la siguiente versión del PMP.
 
 ### 6.6 Planes de gestión de subcontratistas
 
@@ -295,7 +294,7 @@ Los ítems de configuración son el código, la wiki, los issues, la hoja de est
 
 ### 8.5 Gestión de la información
 
-Este proceso (12207 6.3.6) se ejecuta integrado en Gestión de configuración (ver [[03a-Mapa-Procesos-Caracterizacion]]). La información del proyecto (requisitos, riesgos, cronograma, decisiones e informes) vive en el repositorio y su wiki, con acceso para el equipo y los evaluadores. Los datos personales de usuarios no se usan en pruebas: se usan datos sintéticos (Ley 1581). La información del cliente es confidencial durante el contrato y 5 años después (cláusula 8).
+Este proceso (12207 6.3.6) se ejecuta integrado en Gestión de configuración (ver [[03a-Mapa-Procesos-Caracterizacion]]). La información del proyecto (requisitos, riesgos, cronograma, decisiones e informes) vive en el repositorio y su wiki, con acceso para el equipo y el cliente. Los datos personales de usuarios no se usan en pruebas: se usan datos sintéticos (Ley 1581). La información del cliente es confidencial durante el contrato y 5 años después (cláusula 8).
 
 #### 8.5.1 Documentación
 
@@ -319,7 +318,7 @@ Si un asunto no se resuelve en la reunión semanal, se escala según la cláusul
 
 ### 8.6 Aseguramiento de la calidad
 
-Se asegura que el proceso y el producto cumplan este PMP, los requisitos y las normas adoptadas, mediante revisiones cruzadas entre los 2 integrantes, revisión entre pares de cada pull request, verificación por incremento y validación con usuarios. Relación con otros procesos: QA revisa que la verificación y la gestión de configuración se ejecuten como se planificó. **Brecha parcial:** sin auditorías de calidad independientes; el plan de calidad detallado (medidas de producto, calidad en uso y KPI de procesos) es el objeto de la Entrega 2.
+Se asegura que el proceso y el producto cumplan este PMP, los requisitos y las normas adoptadas, mediante revisiones cruzadas entre los 2 integrantes, revisión entre pares de cada pull request, verificación por incremento y validación con usuarios. Relación con otros procesos: QA revisa que la verificación y la gestión de configuración se ejecuten como se planificó. **Brecha parcial:** sin auditorías de calidad independientes; el plan de calidad detallado (medidas de producto, calidad en uso y KPI de procesos) se incorpora en la siguiente versión del PMP.
 
 ### 8.7 Medición
 
@@ -362,13 +361,13 @@ Entidades externas que regulan el producto: la Superintendencia de Industria y C
 
 | Sección de la norma | Estado | Razón |
 |---|---|---|
-| 4.2 Plan de mejora de procesos | Parcial | Solo lecciones por hito; se complementa en la Entrega 2 |
+| 4.2 Plan de mejora de procesos | Parcial | Solo lecciones por hito; el plan formal de mejora se incorpora en la siguiente versión del PMP |
 | 4.3 Plan de infraestructura | Parcial | Sin espacios físicos ni personal administrativo (trabajo remoto) |
 | 4.6.2 Interfaces internas | Parcial | Sin organigrama gráfico |
 | 5.1.4 Plan de formación | Parcial | Solo autoformación, sin horas presupuestadas |
 | 5.2.5 Plan de adquisiciones | Parcial | Sin documentos estándar de compra |
 | 6.3 y 6.4 Control de cronograma y presupuesto | Parcial | No se usa valor ganado (EVM) |
-| 6.5 Plan de aseguramiento de la calidad | Parcial | Sin evaluación de proveedores; plan completo en la Entrega 2 |
+| 6.5 Plan de aseguramiento de la calidad | Parcial | Sin evaluación de proveedores; el plan detallado de calidad se incorpora en la siguiente versión del PMP |
 | 6.6 Gestión de subcontratistas | No aplica | No se subcontrata desarrollo |
 | 8.1 Supervisión del proyecto | Parcial | Sin metas de desempeño individuales |
 | 8.2 Gestión de decisiones | Parcial | Sin criterios de éxito medibles por categoría |
