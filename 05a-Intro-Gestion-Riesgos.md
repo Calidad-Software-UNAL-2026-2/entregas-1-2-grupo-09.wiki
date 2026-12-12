@@ -1,5 +1,8 @@
 # Paso 5.1 — Tailoring normativo de la gestión de riesgos
 
+> **Lidera:** Persona A · **Revisa:** Persona B
+> **Fuentes citadas:** ISO/IEC/IEEE 12207:2017, cláusula 6.3.4 (texto original en inglés entre comillas, con traducción del equipo) y CMMI para Desarrollo v1.3 (CMU/SEI-2010-TR-033), área de proceso *Risk Management* (RSKM) y meta genérica GG 2.
+
 ---
 
 ## 1. Introducción
@@ -27,7 +30,7 @@ Su resultado es el **Registro de Riesgos** (línea base de riesgos del proyecto)
 
 ### 2.1 ISO/IEC/IEEE 12207:2017 — Proceso 6.3.4 Gestión de riesgos
 
-**Contexto que justifica la adaptación.** LiveStream es un proyecto de 6 meses, con un solo cliente y tecnologías de alto riesgo (WebRTC, pasarela de pagos, picos de audiencia). Se aplican todas las actividades del proceso, porque los riesgos del dominio son la principal amenaza al plazo; se adaptan las tareas que suponen interesados reales disponibles o un análisis cuantitativo, que la rúbrica no exige en esta entrega.
+**Contexto que justifica la adaptación.** LiveStream es un proyecto de 6 meses, con un solo cliente y tecnologías de alto riesgo (WebRTC, pasarela de pagos, picos de audiencia). Se aplican todas las actividades del proceso, porque los riesgos del dominio son la principal amenaza al plazo; se adaptan las tareas que suponen interesados reales disponibles o un análisis cuantitativo, para el que no hay datos históricos de proyectos similares.
 
 | Actividad / tarea de 6.3.4.3 (texto de la norma) | Decisión | Justificación |
 |---|---|---|
@@ -50,7 +53,7 @@ Su resultado es el **Registro de Riesgos** (línea base de riesgos del proyecto)
 | d.4) "Once a risk treatment is selected, coordinate management action." | Se aplica | Cada respuesta tiene responsable (Assignee) |
 | **e) "Monitor risks"** (*Monitorear los riesgos*) | **Se aplica** | |
 | e.1) "Continually monitor risks and the risk management context for changes and evaluate the risks when their state has changed." | Se aplica | Revisión semanal de disparadores (ver [[07e-Proceso-Evaluacion-Control]]) |
-| e.2) "Implement and monitor measures to evaluate the effectiveness of risk treatments." | **Parcial** | Se mide con la suma de P × I de los riesgos abiertos por hito; las métricas formales quedan para la Entrega 2 |
+| e.2) "Implement and monitor measures to evaluate the effectiveness of risk treatments." | **Parcial** | Se mide con la suma de P × I de los riesgos abiertos por hito; no se definen métricas formales de efectividad por tratamiento porque no hay datos históricos con qué compararlas |
 | e.3) "Continually monitor for the emergence of new risks and sources throughout the life cycle." | Se aplica | Ejemplo real: RSG-09 se materializó durante la planificación (salida de 3 integrantes) |
 
 **Procesos relacionados no seleccionados aquí:** *Decision Management* (6.3.3) se usa de forma implícita para elegir entre alternativas de tratamiento, pero no se caracteriza por separado; el seguimiento de los riesgos se apoya en *Project Assessment and Control* (6.3.2), caracterizado en el Paso 7.
@@ -65,10 +68,10 @@ Se persigue **GG 2 "Institutionalize a Managed Process"** (*Institucionalizar un
 | **GP 2.3 "Provide Resources"** | Disponer de recursos | GitHub (formulario Riesgo, label `riesgo`, vista del Project), reserva de contingencia del 10 % |
 | **GP 2.4 "Assign Responsibility"** | Designar responsables | Persona A lidera el proceso; cada riesgo tiene dueño (Assignee): A para producto, seguridad, contenido y legal; B para cronograma, costo, alcance, proveedores y equipo |
 | **GP 2.6 "Control Work Products"** | Controlar los productos de trabajo | Cada issue `[RSG-XX]` guarda su historial; la versión inicial del registro es la línea base |
-| **GP 2.7 "Identify and Involve Relevant Stakeholders"** | Involucrar a los interesados | Cliente hipotético; el docente/monitor aclara dudas de dominio |
+| **GP 2.7 "Identify and Involve Relevant Stakeholders"** | Involucrar a los interesados | El cliente revisa el registro de riesgos en cada hito y acepta formalmente los riesgos que se aceptan (RSG-14) |
 | **GP 2.8 "Monitor and Control the Process"** | Monitorear el proceso | Revisión semanal de disparadores dentro del control del proyecto |
 
-*Prácticas genéricas no seleccionadas:* GP 2.1 (no hay una política organizacional de riesgos más allá del proyecto), GP 2.5 (la formación en gestión de riesgos se asume del curso), GP 2.9 (no hay un auditor independiente del proceso) y GP 2.10 (la revisión con la alta gerencia se hace en las revisiones de hito del Paso 7, no por separado).
+*Prácticas genéricas no seleccionadas:* GP 2.1 (no hay una política organizacional de riesgos más allá del proyecto), GP 2.5 (los integrantes ya manejan el análisis P × I, así que no se programa formación aparte), GP 2.9 (no hay un auditor independiente del proceso) y GP 2.10 (la revisión con la alta gerencia se hace en las revisiones de hito del Paso 7, no por separado).
 
 *Nota de terminología:* el modelo de referencia del curso (02a, 04a) usa "Administrar la configuración" para GP 2.6, que es el nombre de la v1.2; en la v1.3 la práctica se llama "Control Work Products". Aquí se cita la v1.3.
 
@@ -123,3 +126,4 @@ El proyecto cuenta con un registro de 15 riesgos priorizados, con dueño y plan 
 
 ---
 
+> El Registro de Riesgos completo se lleva como **Issues** con label `riesgo` (vista "Registro de Riesgos" del Project). Su contenido base está en [[05b-Registro-Riesgos]].
