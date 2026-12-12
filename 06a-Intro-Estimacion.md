@@ -117,7 +117,7 @@ Persona B abrió este paso como un proceso administrado (**GG 2**): redactó el 
 
 ### 3.2 Medir el tamaño y el esfuerzo con dos técnicas
 
-Primero se estimó el tamaño (**CMMI SP 1.2**). Con el FPA, Persona B descompuso los 41 RF en 57 funciones (10 ILF, 2 EIF, 28 EI, 9 EO y 8 EQ) y contó sus DET y RET/FTR; la complejidad salió de las matrices IFPUG y dio 260 PF sin ajustar, 296,4 PF con un VAF de 1,14. En paralelo, ambos integrantes estimaron cada RF con Planning Poker: votaron en secreto, discutieron las diferencias en una segunda ronda y registraron el argumento de cada consenso; el total fue de 193 SP. Luego se convirtió el tamaño en esfuerzo (**SP 1.4**): 4.150 h con FPA a 14 h/PF y 2.316 h con Planning Poker a 12 h/SP.
+Primero se estimó el tamaño (**CMMI SP 1.2**). Con el FPA, Persona B descompuso los 41 RF en 57 funciones (10 ILF, 2 EIF, 28 EI, 9 EO y 8 EQ) y contó sus DET y RET/FTR; la complejidad salió de las matrices IFPUG y dio 260 PF sin ajustar, 296,4 PF con un VAF de 1,14. En paralelo, ambos integrantes estimaron cada RF con Planning Poker: votaron en secreto, discutieron las diferencias en una segunda ronda y registraron el argumento de cada consenso; el total fue de 343 SP. Luego se convirtió el tamaño en esfuerzo (**SP 1.4**): 4.150 h con FPA a 14 h/PF y 4.116 h con Planning Poker a 12 h/SP.
 
 ### 3.3 Cronograma con hitos y ruta crítica
 
@@ -141,7 +141,7 @@ Antes de cerrar, Persona A revisó los conteos del FPA y la lógica de dependenc
 | Técnica | Tamaño | Esfuerzo (horas) | Persona-mes (160 h) |
 |---|---|---|---|
 | FPA (IFPUG, VAF 1,14) | 296,4 PF (260 PF sin ajustar) | 4.150 | 25,9 |
-| Planning Poker (41 RF, 2 votantes) | 193 SP | 2.316 | 14,5 |
+| Planning Poker (41 RF, 2 votantes) | 343 SP | 4.116 | 25,7 |
 | *Referencia:* PERT + gestión continua | — | 3.968 | 24,8 |
 
 **Detalle del FPA por tipo de función** (la complejidad de cada función sale de sus conteos DET y RET/FTR con las matrices IFPUG; ver hoja `FPA`):
@@ -155,11 +155,11 @@ Antes de cerrar, Persona A revisó los conteos del FPA y la lógica de dependenc
 | EQ (consultas externas) | 6 | 2 | 0 | 26 |
 | **Total** | | | | **260** |
 
-**Planning Poker.** Lo hicieron los dos integrantes que planifican la propuesta (Santiago y Adrián), en dos rondas: 22 de los 41 RF tuvieron consenso en la primera ronda y 19 necesitaron discusión y segunda ronda. Después de la sesión hubo una revisión de coherencia en la que se corrigió un error de digitación (RF-01) y se bajaron dos consensos que pesaban más que RF comparables (RF-34 de 8 a 5, RF-41 de 5 a 3). Cada consenso tiene su argumento registrado en la hoja `PlanningPoker`. El RF más pesado es el RF-09 (transmisión WebRTC, 21 SP), seguido de pagos (RF-23), grabación (RF-36) y notificación de inicio (RF-39), con 13 SP cada uno.
+**Planning Poker.** Lo hicieron los dos integrantes que planifican la propuesta (Santiago y Adrián), en dos rondas: 22 de los 41 RF tuvieron consenso en la primera ronda y 19 necesitaron discusión y segunda ronda. Después de la sesión hubo una revisión de coherencia en la que se corrigió un error de digitación (RF-01) y se bajaron dos consensos que pesaban más que RF comparables (RF-34 de 13 a 8, RF-41 de 8 a 5). Cada consenso tiene su argumento registrado en la hoja `PlanningPoker`. En la sesión, cada RF se estimó con todo lo que hay detrás de él: las funciones de datos y transacciones que lo componen, los flujos alternos, las integraciones externas y su definición de terminado (diseño detallado, pruebas, revisión del pull request e integración en el incremento). El RF más pesado es el RF-09 (transmisión WebRTC, 34 SP), seguido del chat en tiempo real (RF-15), pagos (RF-23), grabación (RF-36) y notificación de inicio (RF-39), con 21 SP cada uno.
 
-Capacidad del equipo de desarrollo de la consultora: 5.200 h (5 personas × 26 semanas × 40 h). Las tres cifras caben en ella: Planning Poker 2.316 h (45 %), PERT 3.968 h (76 %) y FPA 4.150 h (80 %).
+Capacidad del equipo de desarrollo de la consultora: 5.200 h (5 personas × 26 semanas × 40 h). Las tres cifras caben en ella: PERT 3.968 h (76 %), Planning Poker 4.116 h (79 %) y FPA 4.150 h (80 %).
 
-**Lectura de la diferencia.** El Planning Poker da 1.834 h menos que el FPA, y la diferencia es esperable: el Poker estima solo el desarrollo de las historias RF, mientras que el FPA mide el tamaño funcional completo (datos, salidas y reglas de negocio) y por eso se acerca a la suma de actividades del cronograma, que además incluye gestión, arquitectura, pruebas de carga y seguridad, corrección de hallazgos y transición. El cronograma y el presupuesto se basan en el PERT; el FPA y el Poker sirven como cotas superior e inferior para juzgarlo. La tasa de 14 h/PF está en el extremo alto de los rangos de referencia para "sistema empresarial mediano" (10–15 h/PF) y "plataforma cloud-native madura" (8–15 h/PF), porque el tiempo real con WebRTC exige más que un sistema transaccional típico. Ambas tasas (14 h/PF y 12 h/SP) se calibran con la velocidad real tras el incremento 1.
+**Lectura de la comparación.** Las dos técnicas convergen: el Planning Poker da 34 h menos que el FPA (menos del 1 %), y ambas quedan un 4 % por encima de la suma PERT de las actividades más la gestión continua. Que dos técnicas independientes, una por tamaño funcional y otra por juicio del equipo, lleguen a valores tan cercanos da confianza en el orden de magnitud del esfuerzo. Como los SP incluyen la definición de terminado de cada historia, el Poker no se compara con las actividades de construcción del cronograma (A06 a A08, A10, A11 y A13 a A15) por separado, sino con el total: su esfuerzo se reparte entre la construcción, la integración y verificación de cada incremento, las pruebas finales y la corrección de hallazgos. El cronograma y el presupuesto se basan en el PERT, porque es la única técnica que ordena el trabajo en el tiempo; el FPA y el Poker sirven para juzgarlo, y la diferencia del 4 % queda cubierta por la reserva de contingencia. La tasa de 14 h/PF está en el extremo alto de los rangos de referencia para "sistema empresarial mediano" (10–15 h/PF) y "plataforma cloud-native madura" (8–15 h/PF), porque el tiempo real con WebRTC exige más que un sistema transaccional típico. Ambas tasas (14 h/PF y 12 h/SP) se calibran con la velocidad real tras el incremento 1.
 
 ## Cronograma: PERT y ruta crítica (días hábiles)
 | ID | Actividad | Hito | Pers. | O | M | P | Pred. | te | σ | ES | EF | LS | LF | Holgura | Crítica | Sem. ini–fin |
