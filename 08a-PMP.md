@@ -10,7 +10,7 @@
 |---|---|
 | Proyecto | Plataforma de Transmisiones en Vivo "LiveStream" |
 | Organización emisora | NodoNueve Software S.A.S. — Grupo 09, Calidad de Software 2026-2, Universidad Nacional de Colombia, Sede Medellín |
-| Identificador | PMP-LS-001, versión 1.0 (línea base) |
+| Identificador | PMP-LS-001, versión 2.0 (con plan de calidad) |
 | Fecha de emisión | 27 de julio de 2027 |
 
 ## Página de firmas
@@ -24,7 +24,8 @@
 
 | Versión | Fecha | Secciones que cambiaron | Por qué |
 |---|---|---|---|
-| 1.0 | 27 de julio de 2027 | Documento completo | Línea base (PMP inicial) |
+| 1.0 | 8 de diciembre de 2026 | Documento completo | Línea base (PMP inicial) |
+| 2.0 | 12 de diciembre de 2026 | Portada, historial, listas de figuras y tablas, 1.1.3, 1.2, 2, 3, 4.2, 4.4, 5.1.1, 6.3, 6.4, 6.5, 8.3, 8.6, 8.7, 8.9, anexos y resumen de brechas | Se incorpora el plan de calidad: medidas de calidad de producto y en uso, KPI de los procesos críticos, ciclo de mejora PDCA y prácticas de mejora continua. Se cierran las brechas de 4.2, 6.3 y 6.4. Se actualiza el Planning Poker (5.1.1). |
 
 Las versiones siguientes se registran en esta tabla. Las páginas modificadas se pueden comparar en el historial de la wiki.
 
@@ -45,6 +46,7 @@ Este plan describe cómo la consultora planificará, ejecutará, controlará y c
 | Modelo de ciclo de vida | [[04c-Modelo-Ciclo-Vida]] |
 | Diagrama de Gantt | [[06a-Intro-Estimacion]] y vista **Roadmap** del Project |
 | Curva S | [[06b-Presupuesto-Curva-S]] |
+| Diagrama de Ishikawa del ciclo PDCA | [[E2-04a-Ciclo-PDCA]] |
 
 ## Lista de tablas
 
@@ -55,6 +57,9 @@ Este plan describe cómo la consultora planificará, ejecutará, controlará y c
 | PERT y ruta crítica (23 actividades) | [[06a-Intro-Estimacion]] e issues `[ACT-XX]` |
 | Presupuesto y reservas | [[06b-Presupuesto-Curva-S]] |
 | Plan de pagos | [[08b-Contrato]], cláusula 6 |
+| Plan de medición de calidad de producto (4 características, 10 medidas) | [[E2-01a-Seleccion-Caracteristicas]] e issues `[CAR-XX]` y `[MED-XX]` (vista **Plan de Medición**) |
+| Medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] |
+| KPI de los procesos críticos | [[E2-03b-KPI-Verificacion]], [[E2-03c-KPI-Arquitectura-Diseno]], [[E2-03d-KPI-Evaluacion-Control]] |
 
 ---
 
@@ -89,7 +94,7 @@ El alcance son 9 módulos (MOD-00 a MOD-08), 41 requisitos funcionales, 14 no fu
 | Informes de carga, seguridad y usabilidad (SUS) | H5 | 22 | Wiki |
 | Producto desplegado, manuales, documentación de APIs y acta de aceptación | H6 | 24 | Producción en la nube del cliente + wiki |
 
-*Entregables internos:* mapa de procesos (`docs/mapa-procesos.md`), registro de riesgos, cronograma en el Project y hoja de estimación. No hay medios físicos ni empaques: todo se entrega en forma digital.
+*Entregables internos:* mapa de procesos (`docs/mapa-procesos.md`), registro de riesgos, cronograma en el Project, hoja de estimación y plan de calidad (medidas de producto y en uso, KPI de procesos e informes de mejora). No hay medios físicos ni empaques: todo se entrega en forma digital.
 
 #### 1.1.4 Resumen de cronograma y presupuesto
 
@@ -99,7 +104,7 @@ El costo base es de 208.060.000 COP. Con la reserva de contingencia del 10 % (20
 
 ### 1.2 Evolución del plan
 
-Este PMP es un documento vivo en la wiki. Hay actualizaciones programadas al cierre de cada hito (H1 a H6), y no programadas cuando se aprueba una orden de cambio o se re-planifica por una desviación (ver sección 6). La versión 1.0 es la línea base y queda bajo control de configuración en el historial de la wiki. Cada cambio posterior lo hace un integrante, lo revisa el otro y se registra en el **Historial de cambios** con versión, fecha, secciones y motivo. Las actualizaciones se comunican al cliente en la siguiente revisión de hito.
+Este PMP es un documento vivo en la wiki. Hay actualizaciones programadas al cierre de cada hito (H1 a H6), y no programadas cuando se aprueba una orden de cambio o se re-planifica por una desviación (ver sección 6). La versión 1.0 es la línea base y queda bajo control de configuración en el historial de la wiki. Cada cambio posterior lo hace un integrante, lo revisa el otro y se registra en el **Historial de cambios** con versión, fecha, secciones y motivo. Las actualizaciones se comunican al cliente en la siguiente revisión de hito. La versión 2.0 incorpora el plan de calidad (secciones 4.2, 6.5, 8.6 y 8.7) y el control por valor ganado (6.3 y 6.4).
 
 ## 2. Referencias
 
@@ -110,6 +115,12 @@ Este PMP es un documento vivo en la wiki. Hay actualizaciones programadas al cie
 | ISO/IEC/IEEE 16326:2009, *Project management* | 2009 | Estructura de este PMP |
 | CMMI para Desarrollo v1.3 (CMU/SEI-2010-TR-033) | 2010 | Áreas de proceso y prácticas |
 | BABOK v3 | 2015 | Estructura de necesidades y requisitos |
+| ISO/IEC 25010:2011, *System and software quality models* | 2011 | Características de calidad de producto y en uso |
+| ISO/IEC 25023:2016, *Measurement of system and software product quality* | 2016 | Medidas de calidad de producto |
+| ISO/IEC 25022:2016, *Measurement of quality in use* | 2016 | Medidas de calidad en uso |
+| Basili, Caldiera y Rombach, *The Goal Question Metric Approach* | 1994 | Plantilla de objetivos GQM |
+| W3C, *Web Content Accessibility Guidelines (WCAG) 2.1* | 2018 | Criterios de accesibilidad (RNF-11, MED-09) |
+| Brooke, *SUS: A quick and dirty usability scale* | 1996 | Cuestionario de satisfacción (RNF-06) |
 | Ley 1581 de 2012 (Colombia) | 2012 | Protección de datos personales |
 | Documentación de Wompi (fuentes de pago y eventos) | consultada 2026-12 | Interfaz de pagos |
 | Wiki del repositorio `entregas-1-2-grupo-09` | Historial de la wiki | Detalle de cada sección |
@@ -133,6 +144,13 @@ Este PMP es un documento vivo en la wiki. Hay actualizaciones programadas al cie
 | EDT / WBS | Estructura de desglose del trabajo |
 | P × I | Probabilidad × impacto (exposición al riesgo) |
 | RSG / ACT / MOD | Prefijos de los issues de riesgo, actividad y módulo |
+| CAR / MED / DEP | Prefijos de los issues de característica de calidad, medida de calidad de producto y dependencia externa |
+| GQM | Goal-Question-Metric: método que deriva las medidas de un objetivo, a través de las preguntas que permiten juzgarlo |
+| KPI | Indicador clave de un proceso, con meta y umbral de alerta |
+| PDCA | Ciclo de mejora Planificar-Hacer-Verificar-Actuar |
+| DRE | Eficacia de detección de defectos: defectos encontrados antes de la entrega sobre el total |
+| EV / AC | Valor ganado (presupuesto del trabajo realmente hecho) / costo real |
+| ADR | Registro de una decisión de arquitectura con su contexto, alternativas y consecuencias |
 | GG / GP / SG / SP (CMMI) | Meta genérica / práctica genérica / meta específica / práctica específica |
 
 ## 4. Contexto del proyecto
@@ -143,7 +161,7 @@ El proyecto sigue un modelo **incremental** con una fase inicial secuencial. En 
 
 ### 4.2 Plan de mejora de procesos
 
-Al cierre de cada hito, la revisión incluye una pregunta sobre el proceso: qué falló, cuál fue la causa raíz y qué se cambia para el siguiente incremento. Las lecciones se registran como issues y los cambios al proceso se reflejan en este PMP. **Brecha parcial:** no hay un plan formal de evaluación de procesos (por ejemplo, contra CMMI). La siguiente versión del PMP lo complementa con KPI por proceso crítico y un ciclo PDCA.
+Los tres procesos críticos (Verificación, Definición de arquitectura y diseño, y Evaluación y control) se evalúan con 3 KPI cada uno, derivados con GQM y con meta y umbral de alerta ([[E2-03b-KPI-Verificacion]], [[E2-03c-KPI-Arquitectura-Diseno]], [[E2-03d-KPI-Evaluacion-Control]]). Los KPI se calculan cada semana o al cierre de cada hito, según su definición. Cuando un KPI cruza su umbral de alerta, se abre un ciclo PDCA: análisis de causa con Ishikawa y cinco porqués, plan de acción a pequeña escala, verificación contra la línea base y estandarización en la definición del proceso, en este PMP o en las plantillas ([[E2-04a-Ciclo-PDCA]]). Entre ciclos, el equipo aplica cinco prácticas de mejora continua: integración continua, revisión por pares con lista de chequeo, registro de decisiones de arquitectura, seguimiento semanal con revisión de dependencias externas y retrospectiva al cierre de cada hito ([[E2-05a-Practicas-Mejora-Continua]]). Las acciones de mejora se registran como issues con el label `accion-correctiva`.
 
 ### 4.3 Plan de infraestructura
 
@@ -151,7 +169,7 @@ Al cierre de cada hito, la revisión incluye una pregunta sobre el proceso: qué
 
 ### 4.4 Métodos, herramientas y técnicas
 
-Requisitos en historias de usuario con criterios de aceptación (BABOK v3); arquitectura con el modelo C4 y registro de decisiones; desarrollo web con WebRTC; control de versiones con Git, ramas cortas y pull requests revisados; pruebas unitarias (cobertura ≥ 70 %), de integración, de carga, de seguridad y de usabilidad (SUS); estimación con FPA, Planning Poker y PERT; gestión en GitHub Projects. Detalle: [[02a-Tailoring-Normativo-Requisitos]], [[07c-Proceso-Arquitectura-Diseno]], [[07d-Proceso-Verificacion]].
+Requisitos en historias de usuario con criterios de aceptación (BABOK v3); arquitectura con el modelo C4 y registro de decisiones (ADR); desarrollo web con WebRTC; control de versiones con Git, ramas cortas y pull requests revisados; pruebas unitarias (cobertura ≥ 70 %), de integración, de carga, de seguridad y de usabilidad (SUS); estimación con FPA, Planning Poker y PERT; gestión en GitHub Projects; medición con GQM y las normas ISO/IEC 25022 y 25023. Detalle: [[02a-Tailoring-Normativo-Requisitos]], [[07c-Proceso-Arquitectura-Diseno]], [[07d-Proceso-Verificacion]].
 
 ### 4.5 Plan de aceptación del producto
 
@@ -188,7 +206,7 @@ Hay dos niveles. El *equipo que elabora y gestiona el plan* está formado por 2 
 
 #### 5.1.1 Plan de estimación
 
-El tamaño se estimó con dos técnicas. El FPA da 296,4 PF y 4.150 h a 14 h/PF, con la complejidad de cada función calculada con sus conteos DET y RET/FTR. El Planning Poker de los 41 RF, hecho por los dos integrantes en dos rondas, da 193 SP, es decir, 2.316 h a 12 h/SP; la diferencia con el FPA se debe a que el Poker solo mide el desarrollo de las historias, sin gestión, pruebas finales ni transición. Ambas se contrastan con la suma PERT de las actividades más la gestión continua (3.968 h). La base de las estimaciones son los RF y sus criterios de aceptación; las tasas por PF y por SP son supuestos que se recalibran al cierre de cada hito con las horas reales. Si la desviación pasa del 15 % en dos hitos seguidos, se re-estima el resto del proyecto. La confianza del cronograma es del 99,8 % de terminar en 26 semanas. Detalle: [[06a-Intro-Estimacion]].
+El tamaño se estimó con dos técnicas. El FPA da 296,4 PF y 4.150 h a 14 h/PF, con la complejidad de cada función calculada con sus conteos DET y RET/FTR. El Planning Poker de los 41 RF, hecho por los dos integrantes en dos rondas, da 343 SP, es decir, 4.116 h a 12 h/SP, a menos del 1 % del FPA. Ambas se contrastan con la suma PERT de las actividades más la gestión continua (3.968 h), que queda un 4 % por debajo; esa diferencia la cubre la reserva de contingencia. La base de las estimaciones son los RF y sus criterios de aceptación; las tasas por PF y por SP son supuestos que se recalibran al cierre de cada hito con las horas reales. Si la desviación pasa del 15 % en dos hitos seguidos, se re-estima el resto del proyecto. La confianza del cronograma es del 99,8 % de terminar en 26 semanas. Detalle: [[06a-Intro-Estimacion]].
 
 #### 5.1.2 Plan de personal
 
@@ -252,15 +270,21 @@ Se considera fuera de alcance todo lo que no esté en [[04b-Declaracion-Alcance]
 
 ### 6.3 Plan de control del cronograma
 
-Cada semana se compara el avance real de cada actividad con su estimación PERT. Una actividad crítica entra en alerta si consume más de la mitad de su holgura o supera su estimación pesimista. Al cierre de cada hito se decide formalmente si se avanza; si el incremento 2 se retrasa, se recorta parte del incremento 3. **Brecha parcial:** no se usa valor ganado (EVM), que la norma recomienda; el avance se mide por actividades e hitos cumplidos. Detalle: [[07e-Proceso-Evaluacion-Control]].
+Cada viernes se compara el avance real de cada actividad con su estimación PERT. El avance se mide por criterios de cierre cumplidos, no por un porcentaje estimado. Con esas duraciones se recalcula la ruta crítica y se obtiene el retraso acumulado (KPI-1 de [[E2-03d-KPI-Evaluacion-Control]]), que entra en alerta si pasa de 5,75 días, la mitad de la reserva de cronograma. Una actividad crítica también entra en alerta si supera su estimación pesimista. Toda dependencia de un tercero (habilitaciones de pasarelas, cuentas de producción, servicios contratados, documentos del cliente) se registra como issue `[DEP-XX]` con dueño y fecha límite igual al inicio más tardío de la actividad que la necesita menos 10 días hábiles, y se revisa en el seguimiento semanal si vence en las próximas 3 semanas. Esta regla se estandarizó con el ciclo PDCA de [[E2-04a-Ciclo-PDCA]]. Al cierre de cada hito se decide formalmente si se avanza; si el incremento 2 se retrasa, se recorta parte del incremento 3. Detalle: [[07e-Proceso-Evaluacion-Control]].
 
 ### 6.4 Plan de control del presupuesto
 
-Cada semana se compara el costo acumulado real con la curva S. La reserva de contingencia la libera el gerente cuando se activa la contingencia de un riesgo identificado, con registro en su issue; la de gestión requiere aprobación del cliente. **Brecha parcial:** sin valor ganado, igual que en 6.3.
+Cada semana se calcula el valor ganado: el costo real acumulado (AC) se compara con el presupuesto del trabajo realmente hecho (EV), medido por criterios de cierre, y ambos se grafican sobre la curva S. La desviación (AC − EV) / EV es el KPI-2 de [[E2-03d-KPI-Evaluacion-Control]]: la meta es ≤ 5 % y entra en alerta si pasa de 10 %, el tamaño de la reserva de contingencia. La reserva de contingencia la libera el gerente cuando se activa la contingencia de un riesgo identificado, con registro en su issue; la de gestión requiere aprobación del cliente.
 
 ### 6.5 Plan de aseguramiento de la calidad
 
-La calidad del producto se controla con verificación por incremento (pruebas funcionales, de integración, carga, seguridad y compatibilidad), validación con usuarios (SUS ≥ 80) y revisión entre pares de cada pull request. La calidad del proceso, con revisiones cruzadas entre los 2 integrantes y no conformidades registradas como issues. **Brecha:** no hay evaluación de proveedores (Wompi y la nube se tratan como riesgos de terceros) ni evaluación formal de procesos. El plan de calidad completo se incorpora en la siguiente versión del PMP.
+El plan de calidad tiene tres niveles:
+
+- **Calidad de producto (ISO/IEC 25010 y 25023).** Se controlan 4 características: Eficiencia de desempeño, Fiabilidad, Seguridad y Usabilidad, con 10 medidas, cada una con objetivo GQM, definición operativa, escala, umbral y momento de recolección. Siete medidas provienen de un RNF y tres son necesidades implícitas: reconexión ante cortes de red, registro de auditoría de la moderación y protección contra acciones irreversibles. Las otras cuatro características se controlan con criterios de aceptación y prácticas del proceso. Detalle: [[E2-01a-Seleccion-Caracteristicas]] e issues `[CAR-XX]` y `[MED-XX]`.
+- **Calidad en uso (ISO/IEC 25010 y 25022).** Se miden Efectividad (tareas completadas ≥ 90 % al suscribirse con Nequi), Eficiencia (≤ 3 min para salir en vivo por primera vez) y Satisfacción (SUS ≥ 80) en tres escenarios de uso, con usuarios reales en el piloto (A19). Detalle: [[E2-02a-Calidad-En-Uso]].
+- **Calidad del proceso.** KPI de los tres procesos críticos, ciclo PDCA cuando un KPI cruza su umbral y prácticas de mejora continua (ver 4.2). Las revisiones cruzadas entre los 2 integrantes y las no conformidades registradas como issues se mantienen.
+
+**Brecha parcial:** no hay evaluación formal de proveedores. Wompi, PayPal y la nube se tratan como riesgos de terceros (RSG-03, RSG-10), y sus trámites se siguen como dependencias externas (6.3).
 
 ### 6.6 Planes de gestión de subcontratistas
 
@@ -286,7 +310,7 @@ Este proceso (12207 6.3.3) se ejecuta integrado en Evaluación y control (ver [[
 
 ### 8.3 Gestión de riesgos
 
-15 riesgos identificados por categoría (técnico, pagos, legal, seguridad, gestión, negocio), analizados con P × I en escala 1–5 y priorizados. Seis son altos: latencia WebRTC (RSG-01), picos de audiencia (RSG-02), integración con Wompi/PayPal (RSG-03), contenido infractor (RSG-05), seguridad (RSG-06) y retraso en la ruta crítica (RSG-08). Cada riesgo tiene dueño, estrategia, prevención, contingencia y disparador; los disparadores se revisan cada semana y los riesgos se reevalúan al cierre de cada incremento. RSG-09 (salida de integrantes) ya se materializó y se aplicó su contingencia. La norma pide considerar riesgos de la relación cliente-proveedor, contractuales, tecnológicos, de tamaño, de entorno, de personal, de cronograma y presupuesto y de aceptación; todos tienen al menos un riesgo en el registro. Detalle: [[05a-Intro-Gestion-Riesgos]], [[05b-Registro-Riesgos]].
+15 riesgos identificados por categoría (técnico, pagos, legal, seguridad, gestión, negocio), analizados con P × I en escala 1–5 y priorizados. Seis son altos: latencia WebRTC (RSG-01), picos de audiencia (RSG-02), integración con Wompi/PayPal (RSG-03), contenido infractor (RSG-05), seguridad (RSG-06) y retraso en la ruta crítica (RSG-08). Cada riesgo tiene dueño, estrategia, prevención, contingencia y disparador; los disparadores se revisan cada semana y los riesgos se reevalúan al cierre de cada incremento. Cada acción preventiva que depende de un tercero se registra también como issue `[DEP-XX]`, para controlar que se ejecute (ver 6.3). RSG-09 (salida de integrantes) ya se materializó y se aplicó su contingencia. La norma pide considerar riesgos de la relación cliente-proveedor, contractuales, tecnológicos, de tamaño, de entorno, de personal, de cronograma y presupuesto y de aceptación; todos tienen al menos un riesgo en el registro. Detalle: [[05a-Intro-Gestion-Riesgos]], [[05b-Registro-Riesgos]].
 
 ### 8.4 Gestión de configuración
 
@@ -318,11 +342,11 @@ Si un asunto no se resuelve en la reunión semanal, se escala según la cláusul
 
 ### 8.6 Aseguramiento de la calidad
 
-Se asegura que el proceso y el producto cumplan este PMP, los requisitos y las normas adoptadas, mediante revisiones cruzadas entre los 2 integrantes, revisión entre pares de cada pull request, verificación por incremento y validación con usuarios. Relación con otros procesos: QA revisa que la verificación y la gestión de configuración se ejecuten como se planificó. **Brecha parcial:** sin auditorías de calidad independientes; el plan de calidad detallado (medidas de producto, calidad en uso y KPI de procesos) se incorpora en la siguiente versión del PMP.
+Se asegura que el proceso y el producto cumplan este PMP, los requisitos y las normas adoptadas, mediante revisiones cruzadas entre los 2 integrantes, revisión entre pares de cada pull request, verificación por incremento y validación con usuarios. Relación con otros procesos: QA revisa que la verificación y la gestión de configuración se ejecuten como se planificó. QA también revisa, al cierre de cada hito, que las medidas del plan de calidad se hayan recolectado en el momento definido y que las acciones correctivas se cierren (ver 6.5). **Brecha parcial:** sin auditorías de calidad independientes.
 
 ### 8.7 Medición
 
-Necesidades de información: ¿las tasas de estimación son realistas? ¿Se cumple el cronograma? ¿Se cumplen los RNF? Medidas: horas reales vs. estimadas por actividad, velocidad en SP por incremento, costo acumulado, defectos abiertos por severidad, cobertura de pruebas y los umbrales de los RNF. Los datos se registran en los issues y se analizan al cierre de cada hito. Detalle: [[06a-Intro-Estimacion]] (proceso 6.3.7).
+Necesidades de información: ¿las tasas de estimación son realistas? ¿Se cumple el cronograma? ¿Se cumplen los RNF? Medidas: horas reales vs. estimadas por actividad, velocidad en SP por incremento, costo acumulado, defectos abiertos por severidad, cobertura de pruebas y los umbrales de los RNF. Desde la versión 2.0, las necesidades de información se derivan con GQM y se agrupan en tres planes: las 10 medidas de calidad de producto (issues `[MED-XX]`), las 3 medidas de calidad en uso y los 9 KPI de los procesos críticos. Cada medida define su fuente, su momento de recolección y su umbral. Los datos se registran en los issues y se analizan al cierre de cada hito, en la retrospectiva. Detalle: [[06a-Intro-Estimacion]] (proceso 6.3.7), [[E2-01a-Seleccion-Caracteristicas]], [[E2-02a-Calidad-En-Uso]] y las páginas de KPI.
 
 ### 8.8 Revisiones y auditorías
 
@@ -338,7 +362,7 @@ Entidades externas que regulan el producto: la Superintendencia de Industria y C
 
 ### 8.9 Verificación y validación
 
-*Verificación:* al cierre de cada incremento y en las pruebas finales. Incluye revisión entre pares, pruebas funcionales por criterios de aceptación, de integración con Wompi y PayPal, de carga (120 % de la carga objetivo durante 1 h), de seguridad (prueba de penetración externa) y de compatibilidad, con trazabilidad requisito → prueba → defecto. *Validación:* pruebas de usabilidad con al menos 10 usuarios (SUS ≥ 80) y un piloto en A19. El responsable de pruebas verifica el trabajo de los desarrolladores y la prueba de penetración la hace un tercero independiente. Detalle: [[07d-Proceso-Verificacion]].
+*Verificación:* al cierre de cada incremento y en las pruebas finales. Incluye revisión entre pares, pruebas funcionales por criterios de aceptación, de integración con Wompi y PayPal, de carga (120 % de la carga objetivo durante 1 h), de seguridad (prueba de penetración externa) y de compatibilidad, con trazabilidad requisito → prueba → defecto. En cada incremento se recolectan las medidas de calidad de producto que corresponden a su alcance (por ejemplo, MED-01 latencia en A09, A12 y A16), y la eficacia de la verificación se controla con los KPI de [[E2-03b-KPI-Verificacion]]. *Validación:* pruebas de usabilidad con al menos 10 usuarios (SUS ≥ 80) y un piloto en A19, donde se toman las medidas de calidad en uso de [[E2-02a-Calidad-En-Uso]]. El responsable de pruebas verifica el trabajo de los desarrolladores y la prueba de penetración la hace un tercero independiente. Detalle: [[07d-Proceso-Verificacion]].
 
 ## 9. Planes adicionales
 
@@ -352,6 +376,7 @@ Entidades externas que regulan el producto: la Superintendencia de Industria y C
 - Anexo A — Hoja de estimación [`06c-Estimacion-LiveStream.xlsx`](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-09/blob/main/docs/06c-Estimacion-LiveStream.xlsx) (FPA, Planning Poker, PERT, presupuesto).
 - Anexo B — Contrato ([[08b-Contrato]]).
 - Anexo C — Ejercicios de tailoring: [[05a-Intro-Gestion-Riesgos]], [[06a-Intro-Estimacion]], [[07c-Proceso-Arquitectura-Diseno]], [[07d-Proceso-Verificacion]], [[07e-Proceso-Evaluacion-Control]].
+- Anexo D — Plan de calidad: [[E2-01a-Seleccion-Caracteristicas]], [[E2-02a-Calidad-En-Uso]], [[E2-03b-KPI-Verificacion]], [[E2-03c-KPI-Arquitectura-Diseno]], [[E2-03d-KPI-Evaluacion-Control]], [[E2-04a-Ciclo-PDCA]] y [[E2-05a-Practicas-Mejora-Continua]].
 
 *Índice:* no se incluye (opcional según la norma); la wiki tiene buscador.
 
@@ -361,13 +386,13 @@ Entidades externas que regulan el producto: la Superintendencia de Industria y C
 
 | Sección de la norma | Estado | Razón |
 |---|---|---|
-| 4.2 Plan de mejora de procesos | Parcial | Solo lecciones por hito; el plan formal de mejora se incorpora en la siguiente versión del PMP |
+| 4.2 Plan de mejora de procesos | Cubierta (v2.0) | KPI por proceso crítico, ciclo PDCA y prácticas de mejora continua |
 | 4.3 Plan de infraestructura | Parcial | Sin espacios físicos ni personal administrativo (trabajo remoto) |
 | 4.6.2 Interfaces internas | Parcial | Sin organigrama gráfico |
 | 5.1.4 Plan de formación | Parcial | Solo autoformación, sin horas presupuestadas |
 | 5.2.5 Plan de adquisiciones | Parcial | Sin documentos estándar de compra |
-| 6.3 y 6.4 Control de cronograma y presupuesto | Parcial | No se usa valor ganado (EVM) |
-| 6.5 Plan de aseguramiento de la calidad | Parcial | Sin evaluación de proveedores; el plan detallado de calidad se incorpora en la siguiente versión del PMP |
+| 6.3 y 6.4 Control de cronograma y presupuesto | Cubierta (v2.0) | Retraso de la ruta crítica y valor ganado con meta y umbral de alerta |
+| 6.5 Plan de aseguramiento de la calidad | Parcial | Plan de calidad completo en v2.0; sin evaluación formal de proveedores |
 | 6.6 Gestión de subcontratistas | No aplica | No se subcontrata desarrollo |
 | 8.1 Supervisión del proyecto | Parcial | Sin metas de desempeño individuales |
 | 8.2 Gestión de decisiones | Parcial | Sin criterios de éxito medibles por categoría |
