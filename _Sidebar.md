@@ -8,7 +8,6 @@
   - [[02c-Necesidades-Negocio]]
   - [[02d-Necesidades-Interesados]]
   - [[02e-Requisitos-Interfaz]]
-  - [[02f-Requisitos-Solucion-Issues]]
 - Paso 3: [[03a-Mapa-Procesos-Caracterizacion]]
 - Paso 4:
   - [[04a-Tailoring-Normativo-Planificacion-Proyecto]]
