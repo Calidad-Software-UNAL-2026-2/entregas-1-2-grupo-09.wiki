@@ -15,7 +15,6 @@
   - [[04c-Modelo-Ciclo-Vida]]
 - Paso 5:
   - [[05a-Intro-Gestion-Riesgos]]
-  - [[05b-Registro-Riesgos]]
 - Paso 6:
   - [[06a-Intro-Estimacion]]
   - [[06b-Presupuesto-Curva-S]]
