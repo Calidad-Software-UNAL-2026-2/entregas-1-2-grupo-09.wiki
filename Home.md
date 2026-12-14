@@ -57,13 +57,25 @@ La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Pr
 
 | Paso | Contenido | Dónde vive | Estado |
 |---|---|---|---|
-| 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | ⬜ |
-| 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ⬜ |
-| 2 | Escenarios, selección de características y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | ⬜ |
-| 3 | KPI de cada proceso crítico | Páginas `E2-03b-KPI-<Proceso>`, ... (molde: [[E2-03a-Molde-KPI-Proceso]]) | ⬜ |
-| 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | ⬜ |
-| 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | ⬜ |
-| 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ⬜ |
+| 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | ✅ |
+| 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ✅ |
+| 2 | Escenarios, selección de características y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | ✅ |
+| 3 | KPI de cada proceso crítico | [[E2-03b-KPI-Verificacion]], [[E2-03c-KPI-Arquitectura-Diseno]], [[E2-03d-KPI-Evaluacion-Control]] (molde: [[E2-03a-Molde-KPI-Proceso]]) | ✅ |
+| 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | ✅ |
+| 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | ✅ |
+| 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1), versión 2.0 | ✅ |
+
+**Responsables y revisión cruzada de la Entrega 2**
+
+| Artefacto | Elabora | Revisa |
+|---|---|---|
+| Paso 1: [[E2-01a-Seleccion-Caracteristicas]], issues `[CAR-XX]` y `[MED-XX]` | Santiago (smierl) | Adrián (Adrian-Iquira) |
+| Paso 2: [[E2-02a-Calidad-En-Uso]] | Adrián (Adrian-Iquira) | Santiago (smierl) |
+| Paso 3: [[E2-03b-KPI-Verificacion]] y [[E2-03c-KPI-Arquitectura-Diseno]] | Santiago (smierl) | Adrián (Adrian-Iquira) |
+| Paso 3: [[E2-03d-KPI-Evaluacion-Control]] | Adrián (Adrian-Iquira) | Santiago (smierl) |
+| Paso 4: [[E2-04a-Ciclo-PDCA]] | Adrián (Adrian-Iquira) | Santiago (smierl) |
+| Paso 5: [[E2-05a-Practicas-Mejora-Continua]] | Santiago (smierl) | Adrián (Adrian-Iquira) |
+| Paso 6: [[08a-PMP]] versión 2.0 | Adrián (Adrian-Iquira) | Santiago (smierl) |
 
 **Paso 6 — historial de revisiones.** Al inicio de [[08a-PMP]] agreguen una tabla como esta, en lenguaje natural. La versión de la Entrega 1 es la primera:
 
