@@ -6,16 +6,16 @@
 
 ## 0. Disparo
 
-- **Proceso crítico elegido y por qué:** Evaluación y control del proyecto ([[E2-03d-KPI-Evaluacion-Control]]). Es el proceso que debe detectar a tiempo un retraso en la ruta crítica, y el incremento 2 (Monetización) es el tramo del cronograma con más dependencias de terceros: Wompi, Nequi Negocios y PayPal (RSG-03). Si el control falla ahí, el retraso se arrastra a las pruebas finales y se materializa RSG-08.
+- **Proceso crítico elegido y por qué:** Evaluación y control del proyecto ([[E2-03d-KPI-Evaluacion-Control]]). Es el proceso que debe detectar a tiempo un retraso en la ruta crítica, y el incremento 2 (Monetización) es el tramo del cronograma con más dependencias de terceros: Wompi, Nequi Negocios y PayPal (RSG-03 (#95)). Si el control falla ahí, el retraso se arrastra a las pruebas finales y se materializa RSG-08 (#100).
 - **Momento del cronograma en que ocurre:** semana 15 (12 de noviembre de 2027), durante A10 Suscripciones y pagos (#75), hito H3 Incremento 2.
 - **KPI que cruzó su umbral de alerta:** KPI-1 Retraso acumulado de la ruta crítica.
-- **Qué pasó:** A10 empezó en la semana 13 con un te de 16,67 días. Durante las semanas 13 y 14, su responsable reportó el avance como "80 %", porque la integración con Wompi funcionaba en el sandbox. En el seguimiento del viernes de la semana 15 se intentó la primera prueba de cobro recurrente con Nequi en el entorno real y falló: Wompi no había habilitado el producto de suscripciones para el comercio del cliente. La solicitud se había enviado en la semana 1, como dice la prevención de RSG-03, pero en la semana 4 Wompi pidió documentos adicionales del cliente (certificado de cámara de comercio actualizado y RUT) y nadie hizo seguimiento a esa respuesta. Con los documentos entregados ese mismo día y una revisión de Wompi de 5 a 8 días hábiles, el equipo proyectó que A10 terminaría 8,5 días hábiles después de su fin planificado.
+- **Qué pasó:** A10 empezó en la semana 13 con un te de 16,67 días. Durante las semanas 13 y 14, su responsable reportó el avance como "80 %", porque la integración con Wompi funcionaba en el sandbox. En el seguimiento del viernes de la semana 15 se intentó la primera prueba de cobro recurrente con Nequi en el entorno real y falló: Wompi no había habilitado el producto de suscripciones para el comercio del cliente. La solicitud se había enviado en la semana 1, como dice la prevención de RSG-03 (#95), pero en la semana 4 Wompi pidió documentos adicionales del cliente (certificado de cámara de comercio actualizado y RUT) y nadie hizo seguimiento a esa respuesta. Con los documentos entregados ese mismo día y una revisión de Wompi de 5 a 8 días hábiles, el equipo proyectó que A10 terminaría 8,5 días hábiles después de su fin planificado.
 - **Valor observado del KPI (línea base del ciclo):** 8,5 días de retraso en la ruta crítica (fin proyectado en el día 127,0 frente a 118,5).
 - **Umbral de alerta del KPI:** más de 5,75 días (la mitad de la reserva de 11,5 días).
 - **Por qué es una señal real de desviación y no una variación normal:**
   1. La desviación típica acumulada de la ruta crítica hasta A10 (A01, A02, A03, A04, A06, A08, A09 y A10) es de 3,51 días. Un retraso de 8,5 días equivale a 2,4 desviaciones típicas: la variación propia de las estimaciones PERT no lo explica.
   2. A10 por sí sola supera su estimación pesimista (24 días frente a un te de 16,67). El PMP (6.3) define esa situación como alerta.
-  3. El retraso no viene del trabajo del equipo, sino de una dependencia externa que estaba identificada (RSG-03) y que el proceso de control no estaba vigilando.
+  3. El retraso no viene del trabajo del equipo, sino de una dependencia externa que estaba identificada (RSG-03 (#95)) y que el proceso de control no estaba vigilando.
 
 ## 1. Planificar
 
@@ -25,11 +25,11 @@
 
 | Categoría | Causa | Explicación |
 |---|---|---|
-| Personas | Nadie tenía asignado el seguimiento del trámite con Wompi | El dueño de RSG-03 es Persona B, pero el trámite lo hacía quien desarrollaba pagos. La respuesta de Wompi de la semana 4 llegó a un correo que nadie revisaba como parte del proyecto. |
+| Personas | Nadie tenía asignado el seguimiento del trámite con Wompi | El dueño de RSG-03 (#95) es Persona B, pero el trámite lo hacía quien desarrollaba pagos. La respuesta de Wompi de la semana 4 llegó a un correo que nadie revisaba como parte del proyecto. |
 | Personas | Avance de A10 reportado con optimismo | El responsable reportó 80 % porque el código funcionaba en el sandbox. No contó la prueba en el entorno real, que era la parte con más riesgo. |
 | Proceso | Dependencias externas sin fecha ni dueño en el cronograma | El cronograma tiene 23 actividades internas. La habilitación de Wompi, que es condición para cerrar A10, no aparecía como elemento con fecha límite. |
 | Proceso | El seguimiento semanal solo revisa issues ACT | La revisión del viernes compara el avance de las actividades con el plan, pero no tiene un paso para revisar trámites con terceros. |
-| Proceso | Prevención de RSG-03 sin control de su ejecución | El plan de respuesta dice "solicitar la habilitación desde la semana 1", y se hizo, pero el registro de riesgos no tiene forma de comprobar que la acción preventiva terminó. |
+| Proceso | Prevención de RSG-03 (#95) sin control de su ejecución | El plan de respuesta dice "solicitar la habilitación desde la semana 1", y se hizo, pero el registro de riesgos no tiene forma de comprobar que la acción preventiva terminó. |
 | Herramientas | El Roadmap no tiene elementos para dependencias externas | El Roadmap del Project solo muestra los issues `[ACT-XX]`. Una dependencia que no es issue no aparece en la línea de tiempo. |
 | Herramientas | El sandbox no reproduce la habilitación de cobros recurrentes | En el sandbox de Wompi el cobro recurrente con Nequi funciona sin habilitación previa, así que las pruebas daban una falsa sensación de avance. |
 | Proveedores | Wompi pidió documentos adicionales del comercio | Para habilitar suscripciones con Nequi Negocios, Wompi revisa la documentación legal del comercio, y la que había del cliente estaba vencida. |

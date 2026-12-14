@@ -8,7 +8,7 @@
 
 - **Proceso:** Verificación (ISO/IEC/IEEE 12207:2017, 6.4.9).
 - **Caracterización en la Entrega 1:** [[07d-Proceso-Verificacion]]
-- **Por qué fue crítico:** primer lugar del Pareto de [[07a-Aplicacion-Normativa]] (12 de 54 puntos), relacionado con calidad, riesgos y ruta crítica. Es el punto donde se comprueba con evidencia si se cumplen los RNF más exigentes (RNF-01, 02, 03, 08 y 09), detecta los riesgos RSG-01, 02 y 06 antes de producción, y tiene 4 actividades en la ruta crítica: A09 (#74), A12 (#77), A16 (#81) y A17 (#82).
+- **Por qué fue crítico:** primer lugar del Pareto de [[07a-Aplicacion-Normativa]] (12 de 54 puntos), relacionado con calidad, riesgos y ruta crítica. Es el punto donde se comprueba con evidencia si se cumplen los RNF más exigentes (RNF-01 (#6), 02, 03, 08 y 09), detecta los riesgos RSG-01 (#65), 02 y 06 antes de producción, y tiene 4 actividades en la ruta crítica: A09 (#74), A12 (#77), A16 (#81) y A17 (#82).
 
 ## 2. Objetivo GQM
 
@@ -18,9 +18,9 @@
 
 | # | Pregunta | Origen (RNF, riesgo o actividad, con `#NN`) |
 |---|---|---|
-| P1 | ¿Qué proporción de los defectos la verificación encuentra antes de que lleguen al piloto o a producción? | RNF-09 (0 fallos críticos al 120 % de la carga) y riesgos RSG-01, RSG-02 y RSG-06, que la verificación debe detectar antes de producción |
-| P2 | ¿Las actividades de verificación de la ruta crítica terminan en el tiempo estimado? | Actividades de la ruta crítica A09 (#74), A12 (#77), A16 (#81) y A17 (#82); riesgo RSG-08 (retraso en la ruta crítica) |
-| P3 | ¿Qué proporción de los requisitos de cada incremento se verifica con evidencia antes de cerrar el hito? | RNF-01, 02, 03, 04 y 08 (umbrales que solo se aceptan con medición) y los hitos H2 a H5, cuyo criterio de cierre es la verificación aprobada |
+| P1 | ¿Qué proporción de los defectos la verificación encuentra antes de que lleguen al piloto o a producción? | RNF-09 (#14) (0 fallos críticos al 120 % de la carga) y riesgos RSG-01 (#65), RSG-02 (#94) y RSG-06 (#98), que la verificación debe detectar antes de producción |
+| P2 | ¿Las actividades de verificación de la ruta crítica terminan en el tiempo estimado? | Actividades de la ruta crítica A09 (#74), A12 (#77), A16 (#81) y A17 (#82); riesgo RSG-08 (#100) (retraso en la ruta crítica) |
+| P3 | ¿Qué proporción de los requisitos de cada incremento se verifica con evidencia antes de cerrar el hito? | RNF-01 (#6), 02, 03, 04 y 08 (umbrales que solo se aceptan con medición) y los hitos H2 a H5, cuyo criterio de cierre es la verificación aprobada |
 
 ## 4. KPI
 
